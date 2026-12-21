@@ -539,3 +539,35 @@ This is the 3rd version of what is probably my most popular project: a vintage t
 This article describes a native port of Metal Gear Solid (PlayStation, 1998) to the ESP32-S3 SoC. It covers the platform layer that replaces the PlayStation hardware, memory placement, the debugging method, the main bugs, performance, and a DIY handheld that runs the game.
 
 ---
+### [Suraj Sharma on X: "Up to €2.5M.
+Zero equity.
+
+The EU's EIC Accelerator gives startups a grant of up to €2.5M and the grant takes 0% of your company.
+
+On top of that:
+- Optional €1M–€10M investment from the EIC Fund (this part is equity or a convertible loan)
+- Coaching, mentors and investor access… / X](https://x.com/suraj_sharma14/status/2107402987224412627)
+
+![preview](https://pbs.twimg.com/media/HT76eTlboAA2ZuB?format=webp&name=large)
+
+Up to €2.5M.
+Zero equity.
+
+The EU's EIC Accelerator gives startups a grant of up to €2.5M and the grant takes 0% of your company.
+
+On top of that:
+- Optional €1M–€10M investment from the EIC Fund (this part is equity or a convertible loan)
+- Coaching, mentors and investor access included
+
+Who can a…
+
+---
+### [Making 1,750 programmable PCB badges for Canada's biggest hackathon Â· Nick Ficara](https://va3ndf.com/blog/hacker-badges/)
+
+![preview](https://va3ndf.com/assets/hero-badge-desk.BHf-5NI6_15IQqV.jpeg)
+
+How a cardstock name tag became 1,750 programmable circuit boards, and everything that went wrong along the way.
+
+---
+- https://roboticsconnected.com/
+---

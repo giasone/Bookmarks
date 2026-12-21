@@ -2071,3 +2071,167 @@ Receive-only Wi-Fi and Bluetooth LE observer for Android. MIT. - OffGridPete/Fie
 🦀 Jumper — an crab robot. Contribute to KingKongRobotics/jumper development by creating an account on GitHub.
 
 ---
+### [GitHub - browser-use/video-use: Edit videos with coding agents · GitHub](https://github.com/browser-use/video-use)
+
+![preview](https://opengraph.githubassets.com/b1252bf11754816596f90693bcbb80449394c3820d2e9273a15783f4bb46794c/browser-use/video-use)
+
+Edit videos with coding agents. Contribute to browser-use/video-use development by creating an account on GitHub.
+
+---
+### [onnx-wakeword/esp32 at main · voicute/onnx-wakeword · GitHub](https://github.com/voicute/onnx-wakeword/tree/main/esp32)
+
+![preview](https://repository-images.githubusercontent.com/1254141215/4462a33c-6bac-4f3b-aa35-1f97dff5448f)
+
+Open-source, fully offline wake word / keyword spotting (KWS) inference engine — ONNX/TFLite <250KB, multi-keyword, multilingual. Train a custom wake word online with auto hard-negative mining; deploy on ESP32 / Raspberry Pi / Android / Web / Windows / macOS / Linux / Home Assistant — runs on any ONNX/TFLite-capable device. - onnx-wakeword/esp32 at main · voicute/onnx-wakeword
+
+---
+### [GitHub - Forrest404/unidex: Pocket e-ink OS for the Waveshare ESP32-S3 1.54" board: class timetable with calendar sync, AI voice notes for Obsidian, a Pet that meets your friends' Pets, name badges and one-button games. Install it from your browser, or pre-order a ready-made one at unidex.shop · GitHub](https://github.com/Forrest404/unidex)
+
+![preview](https://opengraph.githubassets.com/03061bad73b5e19d90b86727cf401057c1737db621a99c19733fc707deaf185b/Forrest404/unidex)
+
+Pocket e-ink OS for the Waveshare ESP32-S3 1.54" board: class timetable with calendar sync, AI voice notes for Obsidian, a Pet that meets your friends' Pets, name badges and one-button games. Install it from your browser, or pre-order a ready-made one at unidex.shop - Forrest404/unidex
+
+---
+### [GitHub - TimothyFran/OtamaticClient: ESP32 library for automatic OTA updates from a remote server · GitHub](https://github.com/TimothyFran/OtamaticClient)
+
+![preview](https://opengraph.githubassets.com/aeb55054d5b8bdcd9072fc0c4d8cef000db073f1d4eb75baf07d4893c30afef8/TimothyFran/OtamaticClient)
+
+ESP32 library for automatic OTA updates from a remote server - TimothyFran/OtamaticClient
+
+---
+### [GitHub - morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools · GitHub](https://github.com/morluto/rea)
+
+![preview](https://repository-images.githubusercontent.com/1209966933/1a3fef9a-be4b-41f4-8830-a94c0e8288cc)
+
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools - morluto/rea
+
+---
+### [GitHub - JacopoPan/aerial-autonomy-stack: An open harness to simulate and deploy PX4/ArduPilot/Betaflight perception-based drone swarms with ROS2, YOLO, NVIDIA Jetson · GitHub](https://github.com/JacopoPan/aerial-autonomy-stack)
+
+![preview](https://repository-images.githubusercontent.com/1005678829/0fcb6f81-34b3-4e05-9acc-abbb61fb6418)
+
+An open harness to simulate and deploy PX4/ArduPilot/Betaflight perception-based drone swarms with ROS2, YOLO, NVIDIA Jetson - JacopoPan/aerial-autonomy-stack
+
+---
+### [GitHub - VIPnytt/Kortlinje: RP2350 mod for IKEA Kortlinje LED display alarm clock · GitHub](https://github.com/VIPnytt/Kortlinje)
+
+![preview](https://opengraph.githubassets.com/f2d00857f71eb5b464ff0b1d4d9ba907b7ca21708f356c4580d0c65a46e0994a/VIPnytt/Kortlinje)
+
+RP2350 mod for IKEA Kortlinje LED display alarm clock - VIPnytt/Kortlinje
+
+---
+### [GitHub - WildweaselMS/NJFE: Use a cheap WiFi ear camera / otoscope (Soulear app, Hopefox) on your PC without the phone app. ESP32-C3 USB bridge + Python viewer with recording and auto-rotation. Also a mini endoscope for electronics, DIY and machines. · GitHub](https://github.com/WildweaselMS/NJFE)
+
+![preview](https://opengraph.githubassets.com/b3e4cf11c3edb0dfa5dcf6901cb0fa2f053e997413451063f80606844e5724e1/WildweaselMS/NJFE)
+
+Use a cheap WiFi ear camera / otoscope (Soulear app, Hopefox) on your PC without the phone app. ESP32-C3 USB bridge + Python viewer with recording and auto-rotation. Also a mini endoscope for electronics, DIY and machines. - WildweaselMS/NJFE
+
+---
+### [cra-dev-wiki/examples/06-fuota-lorawan at main · ADNTIO/cra-dev-wiki · GitHub](https://github.com/ADNTIO/cra-dev-wiki/tree/main/examples/06-fuota-lorawan)
+
+![preview](https://opengraph.githubassets.com/fe578a973bcbbd7bc77a95ed988b8845580f8d2f8459fb922b2dcbd3c2b5e2eb/ADNTIO/cra-dev-wiki)
+
+CRA & Dev — The Cyber Resilience Act applied to embedded development: SBOM, VEX, binary signing, and secrets. Practical episodes in French and English. - cra-dev-wiki/examples/06-fuota-lorawan at main · ADNTIO/cra-dev-wiki
+
+---
+### [GitHub - mrWheel/boxGenerator: A Python tool that generates fully customizable 3D-printable storage boxes with intelligent compartment layout optimization. · GitHub](https://github.com/mrWheel/boxGenerator)
+
+![preview](https://opengraph.githubassets.com/91eeef98c23be3062866a0f56b6c64ce8f0bf2a791e06aa9e84052b89dce228a/mrWheel/boxGenerator)
+
+A Python tool that generates fully customizable 3D-printable storage boxes with intelligent compartment layout optimization. - mrWheel/boxGenerator
+
+---
+### [GitHub - 01Space/ESP32-C3-0.42LCD · GitHub](https://github.com/01Space/ESP32-C3-0.42LCD)
+
+![preview](https://opengraph.githubassets.com/30f68b81093bf4228927b606cc8f72cb384584239c068cc165b663b563a3c889/01Space/ESP32-C3-0.42LCD)
+
+Contribute to 01Space/ESP32-C3-0.42LCD development by creating an account on GitHub.
+
+---
+### [GitHub - FaiyuetCik/EasyREAD: Offline EPUB reader firmware for Seeed Studio reTerminal Sticky · GitHub](https://github.com/FaiyuetCik/EasyREAD?tab=readme-ov-file)
+
+![preview](https://opengraph.githubassets.com/b269bcf035ef9b5d140ee6f3b259d1db92db6cac238d3bb4549335039220e801/FaiyuetCik/EasyREAD)
+
+Offline EPUB reader firmware for Seeed Studio reTerminal Sticky - FaiyuetCik/EasyREAD
+
+---
+### [GitHub - FaiyuetCik/Page-Turner: BLE HID page turner for the Seeed XIAO nRF52840 Plus 1.47-inch touch display · GitHub](https://github.com/FaiyuetCik/Page-Turner)
+
+![preview](https://opengraph.githubassets.com/724de8eca858840d5572a77d18beff4fac98679dc7e0eb1fa51b7c8f994f7928/FaiyuetCik/Page-Turner)
+
+BLE HID page turner for the Seeed XIAO nRF52840 Plus 1.47-inch touch display - FaiyuetCik/Page-Turner
+
+---
+### [GitHub - cvhviz/CAIRN: Cairn: custom MeshCore companion firmware with a touch UI for the Wio Tracker L2 Pro, Heltec V4 and LilyGO T-Display SF32, plus builds for the Wio Tracker L1 Pro, Heltec T096 and about 30 preview boards. Works with the official MeshCore apps. Release images. · GitHub](https://github.com/cvhviz/CAIRN)
+
+![preview](https://opengraph.githubassets.com/daf04ff7039cb5402810b998f70ecca6338743a82a4351c2561d1f1cee379300/cvhviz/CAIRN)
+
+Cairn: custom MeshCore companion firmware with a touch UI for the Wio Tracker L2 Pro, Heltec V4 and LilyGO T-Display SF32, plus builds for the Wio Tracker L1 Pro, Heltec T096 and about 30 preview boards. Works with the official MeshCore apps. Release images. - cvhviz/CAIRN
+
+---
+### [GitHub - bkbroiler88/meshtastic-cyd: meshtastic port for the CYD based on 2.8 · GitHub](https://github.com/bkbroiler88/meshtastic-cyd)
+
+![preview](https://opengraph.githubassets.com/3e4883857856f26a8666898d250f50aecbd1cbfe8d010cd6cedff07be06476fc/bkbroiler88/meshtastic-cyd)
+
+meshtastic port for the CYD based on 2.8. Contribute to bkbroiler88/meshtastic-cyd development by creating an account on GitHub.
+
+---
+### [GitHub - steanlab/BLE-Beacon: Flipper Zero app that simulates unencrypted BLE beacons: BTHome v1/v2, iBeacon, Eddystone TLM, ATC1441, and MiBeacon. Useful for testing BLE scanners, smart-home integrations, and mobile apps. · GitHub](https://github.com/steanlab/BLE-Beacon)
+
+![preview](https://opengraph.githubassets.com/2497aa5dfd798a4f5b63b1ba856a7b4df3752eee695fb99a39fc709e674171a3/steanlab/BLE-Beacon)
+
+Flipper Zero app that simulates unencrypted BLE beacons: BTHome v1/v2, iBeacon, Eddystone TLM, ATC1441, and MiBeacon. Useful for testing BLE scanners, smart-home integrations, and mobile apps. - steanlab/BLE-Beacon
+
+---
+### [GitHub - Twotoz/C5VRX: Ultra-minimal, zero-CPU 5.8 GHz analog FPV video receiver using ESP32-C5 Wi-Fi 6 PHY MODEM_DIAG, BitScrambler WBFM demodulation & resistor DAC CVBS · GitHub](https://github.com/Twotoz/C5VRX)
+
+![preview](https://opengraph.githubassets.com/fd483260f603d921af125490f08b007c30a4b3203e4a09bf4caab9f731713325/Twotoz/C5VRX)
+
+Ultra-minimal, zero-CPU 5.8 GHz analog FPV video receiver using ESP32-C5 Wi-Fi 6 PHY MODEM_DIAG, BitScrambler WBFM demodulation & resistor DAC CVBS - Twotoz/C5VRX
+
+---
+### [GitHub - cnlohr/lolra: Transmit LoRa Frames Without a Radio · GitHub](https://github.com/cnlohr/lolra)
+
+![preview](https://opengraph.githubassets.com/02b0c47d8aa45b3e1f09241bd0671e5a817c09315ab690a1fd5d198c0f16ba73/cnlohr/lolra)
+
+Transmit LoRa Frames Without a Radio. Contribute to cnlohr/lolra development by creating an account on GitHub.
+
+---
+### [GitHub - RicardoJCMarques/SSH.RP: SSH on a RP micro-controller. · GitHub](https://github.com/RicardoJCMarques/SSH.RP)
+
+![preview](https://opengraph.githubassets.com/417560b2ad3d77118470a18d7e9bafbb83f6e00474de60f85ac912c599a442e4/RicardoJCMarques/SSH.RP)
+
+SSH on a RP micro-controller. Contribute to RicardoJCMarques/SSH.RP development by creating an account on GitHub.
+
+---
+### [GitHub - 8perezm/esuyo-esp32-agent: Chat with your ESP32 in a browser. Controls pins, sensors, memory and web via AI tools, with OTA updates. · GitHub](https://github.com/8perezm/esuyo-esp32-agent)
+
+![preview](https://opengraph.githubassets.com/5a4867a4055f43a546adf8ddcbbbebe253de1e4055e5c5dadbea0be2eaa8d961/8perezm/esuyo-esp32-agent)
+
+Chat with your ESP32 in a browser. Controls pins, sensors, memory and web via AI tools, with OTA updates. - 8perezm/esuyo-esp32-agent
+
+---
+### [Install GSP32](https://genereese.github.io/gsp32-install/)
+
+---
+### [GitHub - MakerClassCZ/picostellar: A Night Sky for CircuitPython on the picogame engine: 8,400 stars, constellations, Sun, Moon and planets for any place and time · GitHub](https://github.com/makerClassCZ/picostellar)
+
+![preview](https://opengraph.githubassets.com/d7d89ec1a5d501de0c2d5b13412b0340d9053395db5b7f2e806e76bf8a6a4af2/MakerClassCZ/picostellar)
+
+A Night Sky for CircuitPython on the picogame engine: 8,400 stars, constellations, Sun, Moon and planets for any place and time - MakerClassCZ/picostellar
+
+---
+### [GitHub - jyjblrd/single-propeller-drone: Under-actuated drone with only one motor · GitHub](https://github.com/jyjblrd/single-propeller-drone)
+
+![preview](https://opengraph.githubassets.com/7e4243e9ee91716071aa1cd245d2ba130701d635e9d1d270d5d3a69f9c14b349/jyjblrd/single-propeller-drone)
+
+Under-actuated drone with only one motor. Contribute to jyjblrd/single-propeller-drone development by creating an account on GitHub.
+
+---
+### [GitHub - Twotoz/C5VRX: Ultra-minimal, zero-CPU 5.8 GHz analog FPV video receiver using ESP32-C5 Wi-Fi 6 PHY MODEM_DIAG, BitScrambler WBFM demodulation & resistor DAC CVBS · GitHub](https://github.com/Twotoz/C5VRX)
+
+![preview](https://opengraph.githubassets.com/fd483260f603d921af125490f08b007c30a4b3203e4a09bf4caab9f731713325/Twotoz/C5VRX)
+
+Ultra-minimal, zero-CPU 5.8 GHz analog FPV video receiver using ESP32-C5 Wi-Fi 6 PHY MODEM_DIAG, BitScrambler WBFM demodulation & resistor DAC CVBS - Twotoz/C5VRX
+
+---
