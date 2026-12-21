@@ -2564,3 +2564,122 @@ An open source and DIY laser tag game. Contribute to rev-/LightAir development b
 Visual UI designer for LVGL 9 in Rust: real-LVGL preview, C export for LVGL 9.0-9.6, MCP server for AI agents - georgewoodall82/lv-studio
 
 ---
+### [GitHub - 0x796935/AnalG3N: Open Source G3/N3 Analog Platform · GitHub](https://github.com/0x796935/AnalG3N)
+
+![preview](https://opengraph.githubassets.com/05eb14846296ed9b8f694462a915ffe99f005d58d7e0bcae914939d6a15ad5d7/0x796935/AnalG3N)
+
+Open Source G3/N3 Analog Platform. Contribute to 0x796935/AnalG3N development by creating an account on GitHub.
+
+---
+### [GitHub - yrlmz14/MacOS-on-Raspberry-Pi · GitHub](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi)
+
+![preview](https://opengraph.githubassets.com/b56838b5aca201d9c853930174cf639ed2a796bc7dca1fee8b2e3cb3a42467b2/yrlmz14/MacOS-on-Raspberry-Pi)
+
+Contribute to yrlmz14/MacOS-on-Raspberry-Pi development by creating an account on GitHub.
+
+---
+### [GitHub - cadman86/Kanekata: Free, offline reverse-engineering co-pilot for Autodesk Fusion: 3D scan to native, editable CAD. Your scans never leave your PC. · GitHub](https://github.com/cadman86/Kanekata)
+
+![preview](https://repository-images.githubusercontent.com/1486767228/cd134523-3944-435f-8d59-233200cff8d4)
+
+Free, offline reverse-engineering co-pilot for Autodesk Fusion: 3D scan to native, editable CAD. Your scans never leave your PC. - cadman86/Kanekata
+
+---
+### [GitHub - magpie-printer/magpie: An Open Source CoreXY 3D Printer · GitHub](https://github.com/magpie-printer/magpie/tree/main)
+
+![preview](https://opengraph.githubassets.com/9ea322866c3cc4dd553d2347d54e1e1470e8b7eced02725d2a2b8c4b39d1c290/magpie-printer/magpie)
+
+An Open Source CoreXY 3D Printer. Contribute to magpie-printer/magpie development by creating an account on GitHub.
+
+---
+### [GitHub - keivalya/mango: Describe a robot. Build it. · GitHub](https://github.com/keivalya/mango)
+
+![preview](https://opengraph.githubassets.com/645645164de8b2d782ef6d57e80e6587fd3b993f01c67b6ef9fe99dc36e977c6/keivalya/mango)
+
+Describe a robot. Build it. Contribute to keivalya/mango development by creating an account on GitHub.
+
+---
+### [GitHub - debpalash/VoiceStudio: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. · GitHub](https://github.com/debpalash/VoiceStudio)
+
+![preview](https://repository-images.githubusercontent.com/1206390571/fd6851a0-4e36-4541-a76c-2ad84935d0bc)
+
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. - debpalash/VoiceStudio
+
+---
+### [haretic · GitHub](https://github.com/haretic)
+
+![preview](https://avatars.githubusercontent.com/u/339852071?s=280&v=4)
+
+rabbit r1 custom development - rabbit bunleashed. haretic has 58 repositories available. Follow their code on GitHub.
+
+---
+### [ZoneRobotics/ZRTankMini at main · zonemikel/ZoneRobotics · GitHub](https://github.com/zonemikel/ZoneRobotics/tree/main/ZRTankMini)
+
+![preview](https://opengraph.githubassets.com/173b6f5dd82c48cf71ef32aa6919421ee923dcdb9b8d51cd0d1b98f1f22089a9/zonemikel/ZoneRobotics)
+
+Contribute to zonemikel/ZoneRobotics development by creating an account on GitHub.
+
+---
+### [GitHub - Xtardy/tinypawn: Searchless chess transformers on a $2 ESP8266 and an ESP32-S3: one forward pass per move, no search, ~1730 on Lichess · GitHub](https://github.com/Xtardy/tinypawn)
+
+![preview](https://repository-images.githubusercontent.com/1493766592/87c1c8b7-6337-44a2-9214-fa3f675192a0)
+
+Searchless chess transformers on a $2 ESP8266 and an ESP32-S3: one forward pass per move, no search, ~1730 on Lichess - Xtardy/tinypawn
+
+---
+### [GitHub - TheOGHuzzi/TorrentX · GitHub](https://github.com/TheOGHuzzi/TorrentX)
+
+![preview](https://opengraph.githubassets.com/239889b6fdfd1b8da9d56b5adbae571ff05b703df106d0ffa54e81b5a121f1e2/TheOGHuzzi/TorrentX)
+
+Contribute to TheOGHuzzi/TorrentX development by creating an account on GitHub.
+
+---
+### [GitHub - jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. · GitHub](https://github.com/jonathanmuller/NoModem)
+
+![preview](https://opengraph.githubassets.com/4d44818fd6ad9e8b68cda100fe8cb60f4d2bc958dc028d714435e1504b292380/jonathanmuller/NoModem)
+
+LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. - jonathanmuller/NoModem
+
+---
+### [GitHub - alienlang/alien · GitHub](https://github.com/alienlang/alien)
+
+![preview](https://opengraph.githubassets.com/a2941090080d6cec53fbf1ccb6104f2bd34ddeae86bbea0a4bc94cc8fbc7d6cc/alienlang/alien)
+
+Contribute to alienlang/alien development by creating an account on GitHub.
+
+---
+### [GitHub - getoxide/oxide: A terminal for software engineers · GitHub](https://github.com/getoxide/oxide)
+
+![preview](https://opengraph.githubassets.com/06dcd5798b8597f284dfc1feda56f0bcf8508524ad0a67deb88170477a500a8a/getoxide/oxide)
+
+A terminal for software engineers. Contribute to getoxide/oxide development by creating an account on GitHub.
+
+---
+### [GitHub - emrealtindag/ai-path: Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up. · GitHub](https://github.com/emrealtindag/ai-path)
+
+![preview](https://opengraph.githubassets.com/c1431a2d213a89d6884c255ae79e3116dac0d0393564b3e560d4e693e9e5169e/emrealtindag/ai-path)
+
+Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up. - emrealtindag/ai-path
+
+---
+### [GitHub - arm/device-connect: An open-source protocol by Arm for connecting devices, robots, and AI agents · GitHub](https://github.com/arm/device-connect)
+
+![preview](https://opengraph.githubassets.com/dfc366d252723a6efb2ab0f96693586aaf02851c5439357dbd72c7ed70a2f4ca/arm/device-connect)
+
+An open-source protocol by Arm for connecting devices, robots, and AI agents - arm/device-connect
+
+---
+### [GitHub - luispl77/emwaver: EMWaver — AI electronics workbench, open-hardware STM32 USB-MIDI IR + 433 MHz board, firmware, native apps, and MCU skills · GitHub](https://github.com/luispl77/emwaver)
+
+![preview](https://opengraph.githubassets.com/4899ff9e4282172091cfbc0aabf9e1d9b2456e79130f7c819a6c25b0ba1aed52/luispl77/emwaver)
+
+EMWaver — AI electronics workbench, open-hardware STM32 USB-MIDI IR + 433 MHz board, firmware, native apps, and MCU skills - luispl77/emwaver
+
+---
+### [GitHub - jovemlcxx/pocketMiSTer · GitHub](https://github.com/jovemlcxx/pocketMiSTer)
+
+![preview](https://opengraph.githubassets.com/8853ef1c21b1472cfa0e4a8b120fe01c13bb52757f29cb98c1a65195d3a14c76/jovemlcxx/pocketMiSTer)
+
+Contribute to jovemlcxx/pocketMiSTer development by creating an account on GitHub.
+
+---

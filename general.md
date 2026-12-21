@@ -590,3 +590,34 @@ Push to GitHub and every Pi in your fleet updates itself. Armainer builds your c
 Manufacturer technical data for still-photography films, grouped by maker. 202 documents, 56.3 MB.
 
 ---
+- https://www.reddit.com/r/fpv/s/HYJKgBGGvr
+---
+### [Claude Forward Deployed Engineer](https://anthropic-partners.skilljar.com/path/claude-fde)
+
+![preview](https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/path/27vymqh42flzz/promo-image.1794533436.png)
+
+---
+### [Modular video synthesizer — Raster Weaver — Melted Electronics](https://meltedelectronics.com/raster-weaver/)
+
+Shop the glitch devices
+
+---
+- https://www.puneetpatwari.in/downloads/system-design-fundamentals-by-level.pdf
+---
+### [System Design Series 1: Distributed Systems | Puneet Patwari](https://www.puneetpatwari.in/blogs/series/distributed-systems)
+
+A 23-part series breaking down the distributed-systems fundamentals behind every large-scale architecture - load balancing, caching, sharding, consistency, and more.
+
+---
+### [xkcd: Internet Friends](https://xkcd.com/3338/)
+
+![preview](https://imgs.xkcd.com/internet_friends_crop.png)
+
+---
+### [PDF to EPUB Converter — Free, with Real Chapters & TOC | Convert2EPUB](https://convert2epub.com/)
+
+![preview](https://convert2epub.com/og-image.png?v=new-logo-20261104)
+
+Convert PDF to EPUB free for text documents. Automatic chapter detection, a working table of contents, and reflowable text sized for Kindle and any e-reader.
+
+---
