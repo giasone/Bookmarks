@@ -578,3 +578,15 @@ How a cardstock name tag became 1,750 programmable circuit boards, and everythin
 Film camera repair shops worldwide: 326 workshops in 35 countries, recommended by the community. Find repairs and spare parts near you.
 
 ---
+### [Armainer: deploy containers to your Pi fleet from GitHub](https://armainer.io/?rdt_cid=6145686159113656103)
+
+![preview](https://armainer.io/images/share.jpg)
+
+Push to GitHub and every Pi in your fleet updates itself. Armainer builds your containers on real ARM hardware, ships them over a private registry, and manages each device through a WireGuard tunnel.
+
+---
+### [Ozymandias — Film Library: Datasheets](https://ozymandias.fyi/film-datasheets.html)
+
+Manufacturer technical data for still-photography films, grouped by maker. 202 documents, 56.3 MB.
+
+---

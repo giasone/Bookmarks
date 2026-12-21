@@ -2401,3 +2401,166 @@ Typed async Spotify tools for Python, built on Spotify’s private API. Search p
 Italy: law history, one commit per law taking effect (sources so far) · Part of global law - lexifina/italy-law
 
 ---
+### [GitHub - ahmeabd/italia-corpus: A continuously updated, machine-readable corpus of Italian legislation. Clean structure, versioned updates, and ready-to-use data for parsing, search, and analysis. · GitHub](https://github.com/ahmeabd/italia-corpus)
+
+![preview](https://repository-images.githubusercontent.com/1214533192/92bad3e7-e483-4e9a-85a4-0ceeddc04d18)
+
+A continuously updated, machine-readable corpus of Italian legislation. Clean structure, versioned updates, and ready-to-use data for parsing, search, and analysis. - ahmeabd/italia-corpus
+
+---
+### [GitHub - adellorto/normattiva-mcp: MCP server for the Normattiva Italian legislation API · GitHub](https://github.com/adellorto/normattiva-mcp)
+
+![preview](https://opengraph.githubassets.com/b297c9c68a9c3dfa82745d80015a9e41b4a6ad1db8aaa132fad25aa456462147/adellorto/normattiva-mcp)
+
+MCP server for the Normattiva Italian legislation API - adellorto/normattiva-mcp
+
+---
+- https://github.com/legalize-dev/legalize-it/tree/main/it
+---
+### [GitHub - TheUnkn0wnC0DE/ESP32-OS: KolibriOS-compatible operating system running natively on the ESP32-P4. Touch only, Wi-Fi 6, browser with JavaScript. · GitHub](https://github.com/TheUnkn0wnC0DE/ESP32-OS)
+
+![preview](https://repository-images.githubusercontent.com/1467704246/9be6dfd9-1d1d-4126-90d5-1a42e1a4e7d4)
+
+KolibriOS-compatible operating system running natively on the ESP32-P4. Touch only, Wi-Fi 6, browser with JavaScript. - TheUnkn0wnC0DE/ESP32-OS
+
+---
+### [GitHub - andreax79/tabboz: Tabboz Simulator · GitHub](https://github.com/andreax79/tabboz)
+
+![preview](https://opengraph.githubassets.com/19919833f6885271f1b61143fb0f453bf203f1c1a9cbf4f649caaf6e198e0750/andreax79/tabboz)
+
+Tabboz Simulator. Contribute to andreax79/tabboz development by creating an account on GitHub.
+
+---
+### [GitHub - kaushikray2/TraceMaker at phase-2-end · GitHub](https://github.com/kaushikray2/TraceMaker/tree/phase-2-end)
+
+![preview](https://opengraph.githubassets.com/45863cbff01ba202a6d1bbf81e72c5026a2a052e1ffa67ccd5ffe97a088168ea/kaushikray2/TraceMaker)
+
+Contribute to kaushikray2/TraceMaker development by creating an account on GitHub.
+
+---
+### [GitHub - TheOddSock/pi5-wifi-sdr: Using the Raspberry Pi 5 onboard Wi-Fi chip (BCM43455c0) as a receive-only SDR: 833 kSPS continuous I/Q streaming, 20/80 MSPS snapshots, and Bluetooth LE reception. · GitHub](https://github.com/TheOddSock/pi5-wifi-sdr)
+
+![preview](https://opengraph.githubassets.com/a0d7a7bcd13a948f622f78110a4e506c5a1fbc6dc218addccfa497a33154268c/TheOddSock/pi5-wifi-sdr)
+
+Using the Raspberry Pi 5 onboard Wi-Fi chip (BCM43455c0) as a receive-only SDR: 833 kSPS continuous I/Q streaming, 20/80 MSPS snapshots, and Bluetooth LE reception. - TheOddSock/pi5-wifi-sdr
+
+---
+### [GitHub - grapedjuice/ytm-rs: Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. · GitHub](https://github.com/grapedjuice/ytm-rs)
+
+![preview](https://opengraph.githubassets.com/5a77df2f390c9b6db3dd77105262f6b9a3a90e1fc42456082e357439dcd076b5/grapedjuice/ytm-rs)
+
+Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. - grapedjuice/ytm-rs
+
+---
+### [GitHub - affaan-m/ECC: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. · GitHub](https://github.com/affaan-m/ECC)
+
+![preview](https://opengraph.githubassets.com/b1cbefd674920ba25a0e583f50a8ed3599776510fa3f3fbe123b90beddc07201/affaan-m/ECC)
+
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. - affaan-m/ECC
+
+---
+### [GitHub - hdhrgit/channelstv · GitHub](https://github.com/hdhrgit/channelstv)
+
+![preview](https://opengraph.githubassets.com/5d31cd1aa2226528830f8d827a9c86241d6ae4f9527b67e9b9172d81a43b1373/hdhrgit/channelstv)
+
+Contribute to hdhrgit/channelstv development by creating an account on GitHub.
+
+---
+### [GitHub - DeadTomGC/seeker · GitHub](https://github.com/DeadTomGC/seeker/)
+
+![preview](https://opengraph.githubassets.com/0deea3c2ebe64cbd4cb04f898284bd7cafdb0572f8cd1582011adc5705446825/DeadTomGC/seeker)
+
+Contribute to DeadTomGC/seeker development by creating an account on GitHub.
+
+---
+### [GitHub - acelot/termtastic: Feature-rich handmade Meshtastic® console client written in Rust · GitHub](https://github.com/acelot/termtastic)
+
+![preview](https://opengraph.githubassets.com/bb801e4a818e8913f705449e0560b3714292eac85446e567c3da035dfcb0b471/acelot/termtastic)
+
+Feature-rich handmade Meshtastic® console client written in Rust - acelot/termtastic
+
+---
+### [GitHub - codewitch-honey-crisis/clubhouse_www: A demo of a React website and configuration portal on an ESP-01 · GitHub](https://github.com/codewitch-honey-crisis/clubhouse_www)
+
+![preview](https://opengraph.githubassets.com/8090da66348f0aff477b300d60e6c6e148cddaee7d5d1cbf7c976fc7870c6334/codewitch-honey-crisis/clubhouse_www)
+
+A demo of a React website and configuration portal on an ESP-01 - codewitch-honey-crisis/clubhouse_www
+
+---
+### [GitHub - EunJiGil/x1clip: Turn any eyeglasses into AI glasses · GitHub](https://github.com/EunJiGil/x1clip)
+
+![preview](https://opengraph.githubassets.com/49de7887f5c437746db65af5855fb0d1bdcb86a49b1072f4f776790e7a7ecbce/EunJiGil/x1clip)
+
+Turn any eyeglasses into AI glasses. Contribute to EunJiGil/x1clip development by creating an account on GitHub.
+
+---
+### [GitHub - derdacavga/pocket-size-Ai-assistant: this project compelately free and open source. Based Esp32 C3 · GitHub](https://github.com/derdacavga/pocket-size-Ai-assistant)
+
+![preview](https://opengraph.githubassets.com/8e53b029d828ccea9dee197679a0ad99fa0fa3e8c6513c822e105457d7cc9c6e/derdacavga/pocket-size-Ai-assistant)
+
+this project compelately free and open source. Based Esp32 C3 - derdacavga/pocket-size-Ai-assistant
+
+---
+### [GitHub - sjacksonhodum/prs-fc: PRS-FC rocket flight computer: browser configurator, simulator, STM32 firmware, LoRa ground station · GitHub](https://github.com/sjacksonhodum/prs-fc)
+
+![preview](https://opengraph.githubassets.com/1cc8e862517346b880aa5950ea0d0711da9534d5110bf84697acc8ba812ac621/sjacksonhodum/prs-fc)
+
+PRS-FC rocket flight computer: browser configurator, simulator, STM32 firmware, LoRa ground station - sjacksonhodum/prs-fc
+
+---
+### [GitHub - himique/Reversed_G255W · GitHub](https://github.com/himique/Reversed_G255W)
+
+![preview](https://opengraph.githubassets.com/93448512e6e4728f8a286640662ff5f9cb346a7d4b1b9ba12eb38c23a9574096/himique/Reversed_G255W)
+
+Contribute to himique/Reversed_G255W development by creating an account on GitHub.
+
+---
+### [GitHub - Mcstarcoin/PocketCHIP_re-flasher: This is a Pocketchip re-flasher tool that helps make the nand flash a breeze, no more need to have a masters degree in underwater basket programming just so we can play pico 8. · GitHub](https://github.com/Mcstarcoin/PocketCHIP_re-flasher)
+
+![preview](https://opengraph.githubassets.com/afe91415b64f80a23657c687e447bfd710cbe14099da8d1f64b71af8cd07a088/Mcstarcoin/PocketCHIP_re-flasher)
+
+This is a Pocketchip re-flasher tool that helps make the nand flash a breeze, no more need to have a masters degree in underwater basket programming just so we can play pico 8. - Mcstarcoin/PocketCHIP_re-flasher
+
+---
+### [GitHub - datasurfer82/r1-muse: Community app that runs Muse on a Rabbit R1 (unofficial) · GitHub](https://github.com/datasurfer82/r1-muse)
+
+![preview](https://opengraph.githubassets.com/1dd241483c79dfdc8fc4ba2be0ae4317d9051d5200443004db8325f827aa8331/datasurfer82/r1-muse)
+
+Community app that runs Muse on a Rabbit R1 (unofficial) - datasurfer82/r1-muse
+
+---
+### [GitHub - foxt/chip-alpine · GitHub](https://github.com/foxt/chip-alpine/)
+
+![preview](https://opengraph.githubassets.com/cf0df3262ceba8c586ea3adeaa7ee7896bbc87de0612ddeb1c1e65f01bae4591/foxt/chip-alpine)
+
+Contribute to foxt/chip-alpine development by creating an account on GitHub.
+
+---
+### [GitHub - limengdu/xiao-esp32c5-labs · GitHub](https://github.com/limengdu/xiao-esp32c5-labs)
+
+![preview](https://opengraph.githubassets.com/8e039944d1cd0d8aa0076b533739abaafe7c79c9cc1b070cbe1c2f5ea73ffb98/limengdu/xiao-esp32c5-labs)
+
+Contribute to limengdu/xiao-esp32c5-labs development by creating an account on GitHub.
+
+---
+### [GitHub - opendataloader-project/opendataloader-pdf: PDF Parser for AI-ready data. Open-source. · GitHub](https://github.com/opendataloader-project/opendataloader-pdf)
+
+![preview](https://opengraph.githubassets.com/94fdc82540312af21d7bd4d30ec9fa1734518f266dc29f7162078c6836e49080/opendataloader-project/opendataloader-pdf)
+
+PDF Parser for AI-ready data. Open-source. Contribute to opendataloader-project/opendataloader-pdf development by creating an account on GitHub.
+
+---
+### [GitHub - rev-/LightAir: An open source and DIY laser tag game · GitHub](https://github.com/rev-/LightAir)
+
+![preview](https://opengraph.githubassets.com/0cb3396ea6c22b09313936eb82761008b8593de5374ee660e0362f9c11c70a0f/rev-/LightAir)
+
+An open source and DIY laser tag game. Contribute to rev-/LightAir development by creating an account on GitHub.
+
+---
+### [GitHub - georgewoodall82/lv-studio: Visual UI designer for LVGL 9 in Rust: real-LVGL preview, C export for LVGL 9.0-9.6, MCP server for AI agents · GitHub](https://github.com/georgewoodall82/lv-studio)
+
+![preview](https://opengraph.githubassets.com/d2c9456714800e5490725e0350c986864a33ee8fba34f776e51ed6a584a99c0e/georgewoodall82/lv-studio)
+
+Visual UI designer for LVGL 9 in Rust: real-LVGL preview, C export for LVGL 9.0-9.6, MCP server for AI agents - georgewoodall82/lv-studio
+
+---
