@@ -109,8 +109,6 @@ A collection of useful information for new X banders
 ---
 ### [ESP32 万能遥控器 - 立创开源硬件平台 - 深圳创电优选科技有限公司](https://oshwhub.com/bukaiyuan/ESP32-hang-mu-yao-kong-qi)
 
-![preview](/_next/static/media/logo.e924b854.png)
-
 基于ESP32-S3做一个万能的遥控器，作为以后各种RC模型，机器人的通用控制方案。
 还可以蓝牙连接电脑玩游戏，或者在遥控器上玩自己编写的游戏。
 
@@ -235,13 +233,6 @@ Build your own Eurorack drum module. Find this and other hardware projects on Ha
 ### [ALCH shop](https://www.alch.shop/)
 
 ![preview](http://static1.squarespace.com/static/5ef0b424463e2b2282e97bbc/t/5ef0b6172814402a19ef1ee6/1592833562671/alch+logo+black+v1.png?format=1500w)
-
----
-### [GitHub - POWER-PILL/ASCII-Aquarium: ASCII Aquarium turns your Cheap Yellow Display into an tiny animated ASCII fish tank. It renders a live aquarium scene with animated fish, bubbles, swaying seaweed, tap-to-feed food flakes, occasional octopus & seahorse visitors, selectable backgrounds, preferences, optional Wi-Fi clock sync, & More! · GitHub](https://share.google/931cEz6dM93dU6XGb)
-
-![preview](https://opengraph.githubassets.com/7e4542305cf88a32d7adaa672a5cc0538dcd5b4466ae4fce1e3c6f6a8d12504b/POWER-PILL/ASCII-Aquarium)
-
-ASCII Aquarium turns your Cheap Yellow Display into an tiny animated ASCII fish tank. It renders a live aquarium scene with animated fish, bubbles, swaying seaweed, tap-to-feed food flakes, occasional octopus & seahorse visitors, selectable backgrounds, preferences, optional Wi-Fi clock sync, & More! - POWER-PILL/ASCII-Aquarium
 
 ---
 ### [JetDeck SCOUT](https://jetdeck.io/)
@@ -435,9 +426,11 @@ Free DIY online tool to generate 3D-printable solder paste stencils from your Ge
 ---
 ### [DWeb Camp](https://dwebcamp.org/)
 
-![preview](./static/img/DWebCamp-2026-meta-image.jpg?year=2026.03)
+![preview](https://dwebcamp.org/static/img/2026-theme-visual.jpg)
 
-DWeb Camp
+DWeb Camp 2026: Root Systems is a five-day gathering in nature for builders and dreamers dedicated to building a decentralized web (DWeb). A web that is private, resilient, and beyond the control of a few central powers. Like forests, decentralized systems derive strength from what lies beneath the surface: dense networks of roots, sharing resources without hierarchy, and coordination that persists even when individual nodes disappear.
+
+DWeb Camp: Root Systems invites participants to build technologies that–like living ecosystems–adapt, regenerate, and endure.
 
 ---
 ### [Roamers — endless GitHub discovery](https://roamers.dev/)
@@ -459,7 +452,12 @@ Open KiCad component registry: datasheet-derived footprints, symbols and 3D mode
 Scan any address for tokens stranded in smart wallets, plus unclaimed rewards and airdrops. Free, and the scan runs in your browser.
 
 ---
-- https://rai-lander.itch.io/pixela
+### [Pixela](https://rai-lander.itch.io/pixela)
+
+![preview](https://img.itch.zone/aW1nLzI3NTYyMzQ5LnBuZw==/original/9BElwE.png)
+
+Um projeto DIY de câmera estilizada de pixel art (mas também tira foto normal)
+
 ---
 ### [The dev world - Claim your developer territory](https://thedev.world/)
 
@@ -473,13 +471,6 @@ A living planet shaped by code. Every GitHub commit, PR and review claims new gr
 ![preview](https://i.ytimg.com/vi/zxzVlCIHbjg/maxresdefault.jpg)
 
 Adding switches to a Radiomaster Pocket is easier than you think. Its main board is very similar to a Zorro, so there are spare pins you can easily wire up. ...
-
----
-### [GitHub - atopile/atopile: Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version control and collaboration in hardware; starting with electronics ⚡️ · GitHub](https://share.google/pbVsVx5WC1GZOfn7w)
-
-![preview](https://opengraph.githubassets.com/6efe1cd30baf65defd776d9a752ddbfeac6ba064f361d2eef64ee76968fc548d/atopile/atopile)
-
-Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version control and collaboration in hardware; starting with electronics ⚡️ - atopile/atopile
 
 ---
 - https://pip-assets.raspberrypi.com/categories/634-raspberry-pi-compute-module-4/documents/RP-008168-DS-4-cm4-datasheet.pdf

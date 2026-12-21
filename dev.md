@@ -2692,3 +2692,15 @@ EMWaver — AI electronics workbench, open-hardware STM32 USB-MIDI IR + 433 MHz 
 Contribute to jovemlcxx/pocketMiSTer development by creating an account on GitHub.
 
 ---
+### [GitHub - atopile/atopile: Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version control and collaboration in hardware; starting with electronics ⚡️ · GitHub](https://share.google/pbVsVx5WC1GZOfn7w)
+
+![preview](https://opengraph.githubassets.com/6efe1cd30baf65defd776d9a752ddbfeac6ba064f361d2eef64ee76968fc548d/atopile/atopile)
+
+Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version control and collaboration in hardware; starting with electronics ⚡️ - atopile/atopile
+
+---
+### [GitHub - POWER-PILL/ASCII-Aquarium: ASCII Aquarium turns your Cheap Yellow Display into an tiny animated ASCII fish tank. It renders a live aquarium scene with animated fish, bubbles, swaying seaweed, tap-to-feed food flakes, occasional octopus & seahorse visitors, selectable backgrounds, preferences, optional Wi-Fi clock sync, & More! · GitHub](https://share.google/931cEz6dM93dU6XGb)
+
+![preview](https://opengraph.githubassets.com/7e4542305cf88a32d7adaa672a5cc0538dcd5b4466ae4fce1e3c6f6a8d12504b/POWER-PILL/ASCII-Aquarium)
+
+ASCII Aquarium turns your Cheap Yellow Display into an tiny animated ASCII fish tank. It renders a live aquarium scene with animated fish, bubbles, swaying seaweed, tap-to-feed food flakes, occasional octopus & seahorse visitors, selectable backgrounds, preferences, optional Wi-Fi clock sync, & More! - POWER-PILL/ASCII-Aquarium
