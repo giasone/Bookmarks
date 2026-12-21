@@ -2235,3 +2235,169 @@ Under-actuated drone with only one motor. Contribute to jyjblrd/single-propeller
 Ultra-minimal, zero-CPU 5.8 GHz analog FPV video receiver using ESP32-C5 Wi-Fi 6 PHY MODEM_DIAG, BitScrambler WBFM demodulation & resistor DAC CVBS - Twotoz/C5VRX
 
 ---
+### [GitHub - indecenti/NucleoOS-P4: Custom firmware / OS for the Guition JC1060P470C (JC1060P470C_I_W) ESP32-P4 7" 1024x600 touchscreen display: LVGL 9 launcher, native + WASM apps, app store, offline TTS, web companion, Wi-Fi OTA. · GitHub](https://github.com/indecenti/NucleoOS-P4)
+
+![preview](https://opengraph.githubassets.com/a7c340d75ad258fa1fbe1a39004c95d18eb0de455ad3a3ed266c7899e2b41130/indecenti/NucleoOS-P4)
+
+Custom firmware / OS for the Guition JC1060P470C (JC1060P470C_I_W) ESP32-P4 7" 1024x600 touchscreen display: LVGL 9 launcher, native + WASM apps, app store, offline TTS, web companion, Wi-Fi OTA. - indecenti/NucleoOS-P4
+
+---
+### [GitHub - acelot/termtastic: Feature-rich handmade Meshtastic® console client written in Rust · GitHub](https://github.com/acelot/termtastic)
+
+![preview](https://opengraph.githubassets.com/bb801e4a818e8913f705449e0560b3714292eac85446e567c3da035dfcb0b471/acelot/termtastic)
+
+Feature-rich handmade Meshtastic® console client written in Rust - acelot/termtastic
+
+---
+### [GitHub - CoretechR/PicoLab: Web-GUI Embedded Multitool · GitHub](https://github.com/CoretechR/PicoLab)
+
+![preview](https://opengraph.githubassets.com/27cecc5c83c5b0124670268952aed58a42806d8cc4cc06f6a0ae0cb37f92b7d0/CoretechR/PicoLab)
+
+Web-GUI Embedded Multitool. Contribute to CoretechR/PicoLab development by creating an account on GitHub.
+
+---
+### [GitHub - tonylook/managents: USB desk display showing what your AI coding agents (Claude Code, OpenCode, Codex) are doing — ESP32 firmware, Go helper, 3D-printable enclosure · GitHub](https://github.com/tonylook/managents)
+
+![preview](https://opengraph.githubassets.com/ee99bca76d56c59610283f6bf7d637c36a67fc75c6b35ba3d99ed0ea809f3f5d/tonylook/managents)
+
+USB desk display showing what your AI coding agents (Claude Code, OpenCode, Codex) are doing — ESP32 firmware, Go helper, 3D-printable enclosure - tonylook/managents
+
+---
+### [GitHub - SoMarkAI/OXR: An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training. · GitHub](https://github.com/SoMarkAI/OXR)
+
+![preview](https://opengraph.githubassets.com/a7607675b0f6968244075779830c1c7fc16c9459eecdcb2184ea328aed6614ad/SoMarkAI/OXR)
+
+An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training. - SoMarkAI/OXR
+
+---
+### [GitHub - John-ODell/esp32-p4-rtl-sdr: RTL-SDR Blog V4 spectrum/waterfall receiver, ADS-B aircraft map and Wi-Fi/BLE scanner on the ESP32-P4 kit with the 3.5inch RPi touchscreen. Native ESP-IDF, no Linux. · GitHub](https://github.com/John-ODell/esp32-p4-rtl-sdr)
+
+![preview](https://opengraph.githubassets.com/8d23f2887dbc4fd1a537a291d1914b511b80c83e336c5dd7cd060d3e5fe9113b/John-ODell/esp32-p4-rtl-sdr)
+
+RTL-SDR Blog V4 spectrum/waterfall receiver, ADS-B aircraft map and Wi-Fi/BLE scanner on the ESP32-P4 kit with the 3.5inch RPi touchscreen. Native ESP-IDF, no Linux. - John-ODell/esp32-p4-rtl-sdr
+
+---
+### [Legacy exchange claim checker — EtherDelta, IDEX, Token.Store, WETH](https://jlicerio.github.io/etherdelta-claims/)
+
+---
+- https://github.com/JHTheisen/TMP
+---
+### [GitHub - cifertech/Fennec: Handheld AM / FM / SW receiver on ESP32-S3 and SI4732. SSTV, Morse, RSSI homing, and a web remote. · GitHub](https://github.com/cifertech/Fennec)
+
+![preview](https://opengraph.githubassets.com/d6669160b5db5ac6539a6721324cc22961321f5bba1f5b83cde26b7b41f42bf8/cifertech/Fennec)
+
+Handheld AM / FM / SW receiver on ESP32-S3 and SI4732. SSTV, Morse, RSSI homing, and a web remote. - cifertech/Fennec
+
+---
+### [GitHub - Kemerd/claude-hardware-in-the-loop: Agent-driven hardware-in-the-loop engineering method: Claude Code skill, swarm orchestration, generator-first KiCad PCB pipeline, CadQuery CAD, firmware-in-the-loop, web CAD/PCB viewer. Source-available (HIL-ASA-1.0). · GitHub](https://github.com/Kemerd/claude-hardware-in-the-loop)
+
+![preview](https://opengraph.githubassets.com/fe81e9e99d6c188a16636855579430ecf4345e6a3e7a6a531ab7236176bb73ba/Kemerd/claude-hardware-in-the-loop)
+
+Agent-driven hardware-in-the-loop engineering method: Claude Code skill, swarm orchestration, generator-first KiCad PCB pipeline, CadQuery CAD, firmware-in-the-loop, web CAD/PCB viewer. Source-available (HIL-ASA-1.0). - Kemerd/claude-hardware-in-the-loop
+
+---
+### [LilyGoESP32Projects/t-display-dashboard at main · agarwalsarthak121/LilyGoESP32Projects · GitHub](https://github.com/agarwalsarthak121/LilyGoESP32Projects/tree/main/t-display-dashboard)
+
+![preview](https://opengraph.githubassets.com/2137971c803bd87f29e436ef74fca416b0d9eeabad41610f128d60d7f24860e0/agarwalsarthak121/LilyGoESP32Projects)
+
+Contribute to agarwalsarthak121/LilyGoESP32Projects development by creating an account on GitHub.
+
+---
+### [GitHub - gilankpam/kepyur: Android analog FPV receiver on an RTL8812BU used as an SDR · GitHub](https://github.com/gilankpam/kepyur)
+
+![preview](https://opengraph.githubassets.com/8b23de3361b31a0a3ec747410a771a4f85f11eaa325d88baa7281a9e29951a64/gilankpam/kepyur)
+
+Android analog FPV receiver on an RTL8812BU used as an SDR - gilankpam/kepyur
+
+---
+### [GitHub - Blacksheep909/ESP32_CRSF_Reader: Small Arduino/PlatformIO CRSF and ExpressLRS RC channel reader for ESP32 · GitHub](https://github.com/Blacksheep909/ESP32_CRSF_Reader)
+
+![preview](https://opengraph.githubassets.com/c8bd7c349da25a96d663a7c51c20e4b0ef80505941920d7c0c13225250e80e10/Blacksheep909/ESP32_CRSF_Reader)
+
+Small Arduino/PlatformIO CRSF and ExpressLRS RC channel reader for ESP32 - Blacksheep909/ESP32_CRSF_Reader
+
+---
+### [GitHub - Blacksheep909/Domino-ESP32-Quadruped: Domino, a carbon-frame ESP32 quadruped robot with CRSF radio control, CAD/electronics notes, and Isaac Sim exploration · GitHub](https://github.com/Blacksheep909/Domino-ESP32-Quadruped)
+
+![preview](https://opengraph.githubassets.com/5eb04ed8df2fe0ef0a41f6c0bcaac5ded36bf1d2ebca10b2deff719ef2c2f859/Blacksheep909/Domino-ESP32-Quadruped)
+
+Domino, a carbon-frame ESP32 quadruped robot with CRSF radio control, CAD/electronics notes, and Isaac Sim exploration - Blacksheep909/Domino-ESP32-Quadruped
+
+---
+### [GitHub - ToonVanEyck/OpenFlap: The OpenFlap project aims to create a open source, affordable split-flap display for the makers and tinkerers of the world. · GitHub](https://github.com/ToonVanEyck/OpenFlap)
+
+![preview](https://opengraph.githubassets.com/793886b4dddcc4e8b3adb862e7f70d788e45aff43db01ac352c5cacbf8d4252c/ToonVanEyck/OpenFlap)
+
+The OpenFlap project aims to create a open source, affordable split-flap display for the makers and tinkerers of the world. - ToonVanEyck/OpenFlap
+
+---
+### [GitHub - Tomosawa/ESP32-SuperFlash: ESP32 SuperFlash is a desktop tool for flashing ESP32 firmware and data partitions. It uses Rust and egui and bundles the tools needed to build images and flash them offline. · GitHub](https://github.com/Tomosawa/ESP32-SuperFlash)
+
+![preview](https://opengraph.githubassets.com/153666e0d2a7d9d7a66587b83ccd88b3083efa72958af7d83f0e547d3ba87386/Tomosawa/ESP32-SuperFlash)
+
+ESP32 SuperFlash is a desktop tool for flashing ESP32 firmware and data partitions. It uses Rust and egui and bundles the tools needed to build images and flash them offline. - Tomosawa/ESP32-SuperFlash
+
+---
+### [GitHub - adswill/OnAir-SDR: Free, open-source SDR receiver for macOS, Windows, Linux and Android, with 330+ modes: digital TV (DVB-T/T2/C/S2, ATSC 1.0/3.0, ISDB-T, DTMB), DAB+, FM/RDS, DRM, ADS-B, ACARS, AIS, weather satellites, GNSS, FT8 and ham modes, DMR/P25/TETRA, pagers and more. HackRF, RTL-SDR, Airspy, SDRplay, BladeRF, LimeSDR, Pluto, USRP. · GitHub](https://github.com/adswill/OnAir)
+
+![preview](https://opengraph.githubassets.com/609f4d5978be03bdf092d21530a2b87b98a3cc8a614318ccc41773d2c642db78/adswill/OnAir-SDR)
+
+Free, open-source SDR receiver for macOS, Windows, Linux and Android, with 330+ modes: digital TV (DVB-T/T2/C/S2, ATSC 1.0/3.0, ISDB-T, DTMB), DAB+, FM/RDS, DRM, ADS-B, ACARS, AIS, weather satellites, GNSS, FT8 and ham modes, DMR/P25/TETRA, pagers and more. HackRF, RTL-SDR, Airspy, SDRplay, BladeRF, LimeSDR, Pluto, USRP. - adswill/OnAir-SDR
+
+---
+### [GitHub - bt0r/ArchangeSDR: A lightweight SDR scanner that finds people talking · GitHub](https://github.com/bt0r/ArchangeSDR)
+
+![preview](https://opengraph.githubassets.com/14e415b9656868af9bad7a2e67b1e69e7b318dc378bbc3e0748b0c54ee710f1c/bt0r/ArchangeSDR)
+
+A lightweight SDR scanner that finds people talking - bt0r/ArchangeSDR
+
+---
+### [GitHub - kubernetes/minikube: Run Kubernetes locally · GitHub](https://github.com/kubernetes/minikube)
+
+![preview](https://opengraph.githubassets.com/4ca074f5a9ab7aac97a9396340f7bc444ae4c8e5ff3e4920005b57e0eaa8edad/kubernetes/minikube)
+
+Run Kubernetes locally. Contribute to kubernetes/minikube development by creating an account on GitHub.
+
+---
+### [GitHub - lewtheegg/voxel-flight: An endless procedural voxel flight sim on a 64x64 OLED and an ESP32-C3 SuperMini. Vibe coded with Claude as a hardware stress test. · GitHub](https://github.com/lewtheegg/voxel-flight)
+
+![preview](https://opengraph.githubassets.com/809177a388a39f434766dac3c5ba3b8868b181c4ebcbb79e5338011142298769/lewtheegg/voxel-flight)
+
+An endless procedural voxel flight sim on a 64x64 OLED and an ESP32-C3 SuperMini. Vibe coded with Claude as a hardware stress test. - lewtheegg/voxel-flight
+
+---
+### [GitHub - Hansolox80/a1-mini-pen-plotter: Cross-platform desktop application (Windows, Linux, macOS) for converting SVGs into optimized G-code for Bambu Lab A1 Mini pen plotting. · GitHub](https://github.com/Hansolox80/a1-mini-pen-plotter)
+
+![preview](https://opengraph.githubassets.com/7cf1da11d858f2210518a65910eec8aa6556942a3b8d238d567604c23decdb1d/Hansolox80/a1-mini-pen-plotter)
+
+Cross-platform desktop application (Windows, Linux, macOS) for converting SVGs into optimized G-code for Bambu Lab A1 Mini pen plotting. - Hansolox80/a1-mini-pen-plotter
+
+---
+### [GitHub - gdx54/vectorio: Rust desktop app for pen plotters: vector drawing, generative scenes, 3D models, composable rendering passes, and SVG output. · GitHub](https://github.com/gdx54/vectorio)
+
+![preview](https://opengraph.githubassets.com/12de045c7e989187b9f786d184fbe73e7b6ac599181cda38d0f3a2bd457b59c1/gdx54/vectorio)
+
+Rust desktop app for pen plotters: vector drawing, generative scenes, 3D models, composable rendering passes, and SVG output. - gdx54/vectorio
+
+---
+### [GitHub - Soorya-John/ParqFpV: 3D FPV quad simulator for the RadioMaster Pocket and EdgeTX · GitHub](https://github.com/Soorya-John/ParqFpV)
+
+![preview](https://opengraph.githubassets.com/c282c8a6cb9831176dcab18ee6fef52fbf878a9dba74051c40bf4f6b288216b2/Soorya-John/ParqFpV)
+
+3D FPV quad simulator for the RadioMaster Pocket and EdgeTX - Soorya-John/ParqFpV
+
+---
+### [GitHub - Aran404/SpotAPI: Typed async Spotify tools for Python, built on Spotify’s private API. Search public data without an API key, control playback without Premium, and build catalogue, playlist and player apps. · GitHub](https://github.com/Aran404/SpotAPI)
+
+![preview](https://repository-images.githubusercontent.com/822679171/47362fe7-8285-470c-b2e0-b90a4c93711c)
+
+Typed async Spotify tools for Python, built on Spotify’s private API. Search public data without an API key, control playback without Premium, and build catalogue, playlist and player apps. - Aran404/SpotAPI
+
+---
+### [GitHub - lexifina/italy-law: Italy: law history, one commit per law taking effect (sources so far) · Part of global law · GitHub](https://github.com/lexifina/italy-law)
+
+![preview](https://opengraph.githubassets.com/5da08fe73dc61ae701a34d457b9eb777b9871275d7abba4cc886d0bcac57920a/lexifina/italy-law)
+
+Italy: law history, one commit per law taking effect (sources so far) · Part of global law - lexifina/italy-law
+
+---
