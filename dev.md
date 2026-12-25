@@ -2724,3 +2724,34 @@ Watch analog 5.8 GHz FPV video with your PC's built-in MediaTek Wi-Fi card - cor
 PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents. - hridaya423/kelvin
 
 ---
+### [GitHub - opengeos/RustGIS: A fast, free and open-source GIS in pure Rust. · GitHub](https://github.com/opengeos/RustGIS)
+
+![preview](https://repository-images.githubusercontent.com/1413549354/bb27ba2f-4b20-4353-9d18-414f27e203a2)
+
+A fast, free and open-source GIS in pure Rust. Contribute to opengeos/RustGIS development by creating an account on GitHub.
+
+---
+### [GitHub - lilyanAhmetoglu/fde-interview-handbook · GitHub](https://github.com/lilyanAhmetoglu/fde-interview-handbook)
+
+![preview](https://opengraph.githubassets.com/40b3734142a16be6150463537885f1d995e2d442f880e8b77a3971f6931028bb/lilyanAhmetoglu/fde-interview-handbook)
+
+Contribute to lilyanAhmetoglu/fde-interview-handbook development by creating an account on GitHub.
+
+---
+### [Introduction - Rust for C/C++ Programmers](https://microsoft.github.io/RustTraining/c-cpp-book/)
+
+---
+### [GitHub - LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN. · GitHub](https://github.com/LewisOrton/tailremote)
+
+![preview](https://opengraph.githubassets.com/d83a777070bd66ebf51c19b79c99d8ae1c87e3599658897ac51b5d8649b70ff9/LewisOrton/tailremote)
+
+The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN. - LewisOrton/tailremote
+
+---
+### [GitHub - mtesp32/game: A tiny open city for tiny devices · GitHub](https://github.com/mtesp32/game)
+
+![preview](https://opengraph.githubassets.com/b9e131c443d4930fbc635d2f5fa0ec2c15ba4763c76b0f55b7e0ab711ed49aed/mtesp32/game)
+
+A tiny open city for tiny devices. Contribute to mtesp32/game development by creating an account on GitHub.
+
+---
