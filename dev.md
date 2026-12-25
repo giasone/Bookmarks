@@ -1642,11 +1642,11 @@ Lecture notes, tutorial tasks including solutions as well as online videos for t
 Contribute to slvDev/esp32-ai development by creating an account on GitHub.
 
 ---
-### [GitHub - paulneja/Linux-on-esp32-S3](https://github.com/paulneja/Linux-on-esp32-S3)
+### [GitHub - paulneja/Waiti-Linux](https://github.com/paulneja/Waiti-Linux)
 
 ![preview](https://opengraph.githubassets.com/c9d2410555a381fc5e800cd492fbbbee405896aa6e78c3d139f859f01951935d/paulneja/Linux-on-esp32-S3)
 
-Real Linux 6.11 running natively on the ESP32-S3's Xtensa cores (not emulated), with working WiFi and the chip's hardware RSA accelerator exposed to the Linux Crypto API. One flashable image; 16MB flash / 8MB PSRAM; NOMMU; STA-only. - paulneja/Linux-on-esp32-S3
+Real Linux 6.11 running natively on the ESP32-S3's Xtensa cores (not emulated), with working WiFi and the chip's hardware RSA accelerator exposed to the Linux Crypto API. One flashable image; 16MB flash / 8MB PSRAM; NOMMU; STA-only. - paulneja/Waiti-Linux
 
 ---
 ### [GitHub - Little-Tower/OpenPocket](https://github.com/Little-Tower/OpenPocket)
@@ -2030,22 +2030,24 @@ Open-source, AWS-compatible cloud for bare-metal, edge and on-premise. Run exist
 A minimal SSH tunneling service. Expose your local apps to the internet with a single command. - klipitkas/tunnl.gg
 
 ---
-### [TinyDesk documentation](https://schikani.github.io/tinydesk-docs/#/)
+### [GitHub - TinyDesk documentation](https://schikani.github.io/tinydesk-docs/#/)
 
 TinyDesk: a windowed text desktop for microcontrollers, drawn in a compatible UTF-8 terminal, with ports for ESP32 boards, Linux and Windows
 
 ---
-### [OpenScan](https://openscan-org.github.io/OpenScan-Doc/?fbclid=IwVERTSAUri55leHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHjPSsmV_LxJc7EzmkOKM0kTLv9mMK0a8KPp2qve6scQDk26XvOWp0FYIFPhB_aem_4F5aCU12tnv7zJDv4Os_CA&sfnsn=scwspmo)
+### [GitHub - OpenScan](https://openscan-org.github.io/OpenScan-Doc/)
+
+OpenScan is a modular concept, which can be used to build your photogrammetry based 3D scanner. You can simply use the individual modules and adjust it to your needs (i.e. firmware, 3d printed design, PCB, photogrammetry cloud processing ...). The center piece is a Raspberry Pi driven camera/motor controller, which can be used to drive various photogrammetry rigs.
 
 ---
-### [OpenScan-Design/files/Mini/V1 at main · OpenScan-org/OpenScan-Design · GitHub](https://github.com/OpenScan-org/OpenScan-Design/tree/main/files/Mini/V1?fbclid=IwVERTSAUri8RleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABHp2Vc3ilo22kluLCmTzgvxfx7eOzye52069AF38S66ttauVHh_5kP6NXpLNr_aem_NVAE_BJ9L0J5ArbT8_b18A&sfnsn=scwspmo)
+### [GitHub - OpenScan-org/OpenScan-Design](https://github.com/OpenScan-org/OpenScan-Design/tree/main/files/Mini/V1)
 
 ![preview](https://opengraph.githubassets.com/1a4b61da1b69f2016e4d9007bf4b7f817e4feac6f54f232f1be07fb4b6e59a54/OpenScan-org/OpenScan-Design)
 
 Collection of existing 3d scanner designs and 3d printable files - OpenScan-Design/files/Mini/V1 at main · OpenScan-org/OpenScan-Design
 
 ---
-### [GitHub - alexsprojects0/Pen-plotter: A 180mm × 106.5mm pen plotter driven by four 28BYJ-48 stepper motors. It can run on any microcontroller with at least 12 output pins, but all my code is written for the Arduino Uno. · GitHub](https://github.com/alexsprojects0/Pen-plotter?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAaf0tymhGT4kno1N_ZVix6V8tpRU4aUvkYALhhVmsdYbSqXj7rLpqp7yhbm74Q_aem_gDvKGnnPSF4yNRVK1QKsMg)
+### [GitHub - alexsprojects0/Pen-plotter](https://github.com/alexsprojects0/Pen-plotter)
 
 ![preview](https://opengraph.githubassets.com/996aad2b76ff00cf2170c59f782b3824a748128b436f752ced9156db14b422c8/alexsprojects0/Pen-plotter)
 
@@ -2087,199 +2089,201 @@ Receive-only Wi-Fi and Bluetooth LE observer for Android. MIT. - OffGridPete/Fie
 Edit videos with coding agents. Contribute to browser-use/video-use development by creating an account on GitHub.
 
 ---
-### [onnx-wakeword/esp32 at main · voicute/onnx-wakeword · GitHub](https://github.com/voicute/onnx-wakeword/tree/main/esp32)
+### [GitHub - voicute/onnx-wakeword](https://github.com/voicute/onnx-wakeword/tree/main/esp32)
 
 ![preview](https://repository-images.githubusercontent.com/1254141215/4462a33c-6bac-4f3b-aa35-1f97dff5448f)
 
 Open-source, fully offline wake word / keyword spotting (KWS) inference engine — ONNX/TFLite <250KB, multi-keyword, multilingual. Train a custom wake word online with auto hard-negative mining; deploy on ESP32 / Raspberry Pi / Android / Web / Windows / macOS / Linux / Home Assistant — runs on any ONNX/TFLite-capable device. - onnx-wakeword/esp32 at main · voicute/onnx-wakeword
 
 ---
-### [GitHub - Forrest404/unidex: Pocket e-ink OS for the Waveshare ESP32-S3 1.54" board: class timetable with calendar sync, AI voice notes for Obsidian, a Pet that meets your friends' Pets, name badges and one-button games. Install it from your browser, or pre-order a ready-made one at unidex.shop · GitHub](https://github.com/Forrest404/unidex)
+### [GitHub - Forrest404/unidex](https://github.com/Forrest404/unidex)
 
 ![preview](https://opengraph.githubassets.com/03061bad73b5e19d90b86727cf401057c1737db621a99c19733fc707deaf185b/Forrest404/unidex)
 
 Pocket e-ink OS for the Waveshare ESP32-S3 1.54" board: class timetable with calendar sync, AI voice notes for Obsidian, a Pet that meets your friends' Pets, name badges and one-button games. Install it from your browser, or pre-order a ready-made one at unidex.shop - Forrest404/unidex
 
 ---
-### [GitHub - TimothyFran/OtamaticClient: ESP32 library for automatic OTA updates from a remote server · GitHub](https://github.com/TimothyFran/OtamaticClient)
+### [GitHub - TimothyFran/OtamaticClient](https://github.com/TimothyFran/OtamaticClient)
 
 ![preview](https://opengraph.githubassets.com/aeb55054d5b8bdcd9072fc0c4d8cef000db073f1d4eb75baf07d4893c30afef8/TimothyFran/OtamaticClient)
 
 ESP32 library for automatic OTA updates from a remote server - TimothyFran/OtamaticClient
 
 ---
-### [GitHub - morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools · GitHub](https://github.com/morluto/rea)
+### [GitHub - morluto/rea](https://github.com/morluto/rea)
 
 ![preview](https://repository-images.githubusercontent.com/1209966933/1a3fef9a-be4b-41f4-8830-a94c0e8288cc)
 
-Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools - morluto/rea
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools - morluto/rea
 
 ---
-### [GitHub - JacopoPan/aerial-autonomy-stack: An open harness to simulate and deploy PX4/ArduPilot/Betaflight perception-based drone swarms with ROS2, YOLO, NVIDIA Jetson · GitHub](https://github.com/JacopoPan/aerial-autonomy-stack)
+### [GitHub - JacopoPan/aerial-autonomy-stack](https://github.com/JacopoPan/aerial-autonomy-stack)
 
 ![preview](https://repository-images.githubusercontent.com/1005678829/0fcb6f81-34b3-4e05-9acc-abbb61fb6418)
 
 An open harness to simulate and deploy PX4/ArduPilot/Betaflight perception-based drone swarms with ROS2, YOLO, NVIDIA Jetson - JacopoPan/aerial-autonomy-stack
 
 ---
-### [GitHub - VIPnytt/Kortlinje: RP2350 mod for IKEA Kortlinje LED display alarm clock · GitHub](https://github.com/VIPnytt/Kortlinje)
+### [GitHub - VIPnytt/Kortlinje](https://github.com/VIPnytt/Kortlinje)
 
 ![preview](https://opengraph.githubassets.com/f2d00857f71eb5b464ff0b1d4d9ba907b7ca21708f356c4580d0c65a46e0994a/VIPnytt/Kortlinje)
 
 RP2350 mod for IKEA Kortlinje LED display alarm clock - VIPnytt/Kortlinje
 
 ---
-### [GitHub - WildweaselMS/NJFE: Use a cheap WiFi ear camera / otoscope (Soulear app, Hopefox) on your PC without the phone app. ESP32-C3 USB bridge + Python viewer with recording and auto-rotation. Also a mini endoscope for electronics, DIY and machines. · GitHub](https://github.com/WildweaselMS/NJFE)
+### [GitHub - WildweaselMS/NJFE](https://github.com/WildweaselMS/NJFE)
 
 ![preview](https://opengraph.githubassets.com/b3e4cf11c3edb0dfa5dcf6901cb0fa2f053e997413451063f80606844e5724e1/WildweaselMS/NJFE)
 
 Use a cheap WiFi ear camera / otoscope (Soulear app, Hopefox) on your PC without the phone app. ESP32-C3 USB bridge + Python viewer with recording and auto-rotation. Also a mini endoscope for electronics, DIY and machines. - WildweaselMS/NJFE
 
 ---
-### [cra-dev-wiki/examples/06-fuota-lorawan at main · ADNTIO/cra-dev-wiki · GitHub](https://github.com/ADNTIO/cra-dev-wiki/tree/main/examples/06-fuota-lorawan)
+### [GitHub - ADNTIO/cra-dev-wiki](https://github.com/ADNTIO/cra-dev-wiki/tree/main/examples/06-fuota-lorawan)
 
 ![preview](https://opengraph.githubassets.com/fe578a973bcbbd7bc77a95ed988b8845580f8d2f8459fb922b2dcbd3c2b5e2eb/ADNTIO/cra-dev-wiki)
 
 CRA & Dev — The Cyber Resilience Act applied to embedded development: SBOM, VEX, binary signing, and secrets. Practical episodes in French and English. - cra-dev-wiki/examples/06-fuota-lorawan at main · ADNTIO/cra-dev-wiki
 
 ---
-### [GitHub - mrWheel/boxGenerator: A Python tool that generates fully customizable 3D-printable storage boxes with intelligent compartment layout optimization. · GitHub](https://github.com/mrWheel/boxGenerator)
+### [GitHub - mrWheel/boxGenerator](https://github.com/mrWheel/boxGenerator)
 
 ![preview](https://opengraph.githubassets.com/91eeef98c23be3062866a0f56b6c64ce8f0bf2a791e06aa9e84052b89dce228a/mrWheel/boxGenerator)
 
 A Python tool that generates fully customizable 3D-printable storage boxes with intelligent compartment layout optimization. - mrWheel/boxGenerator
 
 ---
-### [GitHub - 01Space/ESP32-C3-0.42LCD · GitHub](https://github.com/01Space/ESP32-C3-0.42LCD)
+### [GitHub - 01Space/ESP32-C3-0.42LCD](https://github.com/01Space/ESP32-C3-0.42LCD)
 
 ![preview](https://opengraph.githubassets.com/30f68b81093bf4228927b606cc8f72cb384584239c068cc165b663b563a3c889/01Space/ESP32-C3-0.42LCD)
 
 Contribute to 01Space/ESP32-C3-0.42LCD development by creating an account on GitHub.
 
 ---
-### [GitHub - FaiyuetCik/EasyREAD: Offline EPUB reader firmware for Seeed Studio reTerminal Sticky · GitHub](https://github.com/FaiyuetCik/EasyREAD?tab=readme-ov-file)
+### [GitHub - FaiyuetCik/EasyREAD](https://github.com/FaiyuetCik/EasyREAD?tab=readme-ov-file)
 
 ![preview](https://opengraph.githubassets.com/b269bcf035ef9b5d140ee6f3b259d1db92db6cac238d3bb4549335039220e801/FaiyuetCik/EasyREAD)
 
 Offline EPUB reader firmware for Seeed Studio reTerminal Sticky - FaiyuetCik/EasyREAD
 
 ---
-### [GitHub - FaiyuetCik/Page-Turner: BLE HID page turner for the Seeed XIAO nRF52840 Plus 1.47-inch touch display · GitHub](https://github.com/FaiyuetCik/Page-Turner)
+### [GitHub - FaiyuetCik/Page-Turner](https://github.com/FaiyuetCik/Page-Turner)
 
 ![preview](https://opengraph.githubassets.com/724de8eca858840d5572a77d18beff4fac98679dc7e0eb1fa51b7c8f994f7928/FaiyuetCik/Page-Turner)
 
 BLE HID page turner for the Seeed XIAO nRF52840 Plus 1.47-inch touch display - FaiyuetCik/Page-Turner
 
 ---
-### [GitHub - cvhviz/CAIRN: Cairn: custom MeshCore companion firmware with a touch UI for the Wio Tracker L2 Pro, Heltec V4 and LilyGO T-Display SF32, plus builds for the Wio Tracker L1 Pro, Heltec T096 and about 30 preview boards. Works with the official MeshCore apps. Release images. · GitHub](https://github.com/cvhviz/CAIRN)
+### [GitHub - cvhviz/CAIRN](https://github.com/cvhviz/CAIRN)
 
 ![preview](https://opengraph.githubassets.com/daf04ff7039cb5402810b998f70ecca6338743a82a4351c2561d1f1cee379300/cvhviz/CAIRN)
 
 Cairn: custom MeshCore companion firmware with a touch UI for the Wio Tracker L2 Pro, Heltec V4 and LilyGO T-Display SF32, plus builds for the Wio Tracker L1 Pro, Heltec T096 and about 30 preview boards. Works with the official MeshCore apps. Release images. - cvhviz/CAIRN
 
 ---
-### [GitHub - bkbroiler88/meshtastic-cyd: meshtastic port for the CYD based on 2.8 · GitHub](https://github.com/bkbroiler88/meshtastic-cyd)
+### [GitHub - bkbroiler88/meshtastic-cyd](https://github.com/bkbroiler88/meshtastic-cyd)
 
 ![preview](https://opengraph.githubassets.com/3e4883857856f26a8666898d250f50aecbd1cbfe8d010cd6cedff07be06476fc/bkbroiler88/meshtastic-cyd)
 
 meshtastic port for the CYD based on 2.8. Contribute to bkbroiler88/meshtastic-cyd development by creating an account on GitHub.
 
 ---
-### [GitHub - steanlab/BLE-Beacon: Flipper Zero app that simulates unencrypted BLE beacons: BTHome v1/v2, iBeacon, Eddystone TLM, ATC1441, and MiBeacon. Useful for testing BLE scanners, smart-home integrations, and mobile apps. · GitHub](https://github.com/steanlab/BLE-Beacon)
+### [GitHub - steanlab/BLE-Beacon](https://github.com/steanlab/BLE-Beacon)
 
 ![preview](https://opengraph.githubassets.com/2497aa5dfd798a4f5b63b1ba856a7b4df3752eee695fb99a39fc709e674171a3/steanlab/BLE-Beacon)
 
 Flipper Zero app that simulates unencrypted BLE beacons: BTHome v1/v2, iBeacon, Eddystone TLM, ATC1441, and MiBeacon. Useful for testing BLE scanners, smart-home integrations, and mobile apps. - steanlab/BLE-Beacon
 
 ---
-### [GitHub - Twotoz/C5VRX: Ultra-minimal, zero-CPU 5.8 GHz analog FPV video receiver using ESP32-C5 Wi-Fi 6 PHY MODEM_DIAG, BitScrambler WBFM demodulation & resistor DAC CVBS · GitHub](https://github.com/Twotoz/C5VRX)
+### [GitHub - Twotoz/C5VRX](https://github.com/Twotoz/C5VRX)
 
 ![preview](https://opengraph.githubassets.com/fd483260f603d921af125490f08b007c30a4b3203e4a09bf4caab9f731713325/Twotoz/C5VRX)
 
 Ultra-minimal, zero-CPU 5.8 GHz analog FPV video receiver using ESP32-C5 Wi-Fi 6 PHY MODEM_DIAG, BitScrambler WBFM demodulation & resistor DAC CVBS - Twotoz/C5VRX
 
 ---
-### [GitHub - cnlohr/lolra: Transmit LoRa Frames Without a Radio · GitHub](https://github.com/cnlohr/lolra)
+### [GitHub - cnlohr/lolra](https://github.com/cnlohr/lolra)
 
 ![preview](https://opengraph.githubassets.com/02b0c47d8aa45b3e1f09241bd0671e5a817c09315ab690a1fd5d198c0f16ba73/cnlohr/lolra)
 
 Transmit LoRa Frames Without a Radio. Contribute to cnlohr/lolra development by creating an account on GitHub.
 
 ---
-### [GitHub - RicardoJCMarques/SSH.RP: SSH on a RP micro-controller. · GitHub](https://github.com/RicardoJCMarques/SSH.RP)
+### [GitHub - RicardoJCMarques/SSH.RP](https://github.com/RicardoJCMarques/SSH.RP)
 
 ![preview](https://opengraph.githubassets.com/417560b2ad3d77118470a18d7e9bafbb83f6e00474de60f85ac912c599a442e4/RicardoJCMarques/SSH.RP)
 
 SSH on a RP micro-controller. Contribute to RicardoJCMarques/SSH.RP development by creating an account on GitHub.
 
 ---
-### [GitHub - 8perezm/esuyo-esp32-agent: Chat with your ESP32 in a browser. Controls pins, sensors, memory and web via AI tools, with OTA updates. · GitHub](https://github.com/8perezm/esuyo-esp32-agent)
+### [GitHub - 8perezm/esuyo-esp32-agent](https://github.com/8perezm/esuyo-esp32-agent)
 
 ![preview](https://opengraph.githubassets.com/5a4867a4055f43a546adf8ddcbbbebe253de1e4055e5c5dadbea0be2eaa8d961/8perezm/esuyo-esp32-agent)
 
 Chat with your ESP32 in a browser. Controls pins, sensors, memory and web via AI tools, with OTA updates. - 8perezm/esuyo-esp32-agent
 
 ---
-### [Install GSP32](https://genereese.github.io/gsp32-install/)
+### [GitHub - Install GSP32](https://genereese.github.io/gsp32-install/)
+
+A MicroPython web UI for ESP32, ESP32-C3 and ESP32-S3 devices.
 
 ---
-### [GitHub - MakerClassCZ/picostellar: A Night Sky for CircuitPython on the picogame engine: 8,400 stars, constellations, Sun, Moon and planets for any place and time · GitHub](https://github.com/makerClassCZ/picostellar)
+### [GitHub - MakerClassCZ/picostellar](https://github.com/makerClassCZ/picostellar)
 
 ![preview](https://opengraph.githubassets.com/d7d89ec1a5d501de0c2d5b13412b0340d9053395db5b7f2e806e76bf8a6a4af2/MakerClassCZ/picostellar)
 
 A Night Sky for CircuitPython on the picogame engine: 8,400 stars, constellations, Sun, Moon and planets for any place and time - MakerClassCZ/picostellar
 
 ---
-### [GitHub - jyjblrd/single-propeller-drone: Under-actuated drone with only one motor · GitHub](https://github.com/jyjblrd/single-propeller-drone)
+### [GitHub - jyjblrd/single-propeller-drone](https://github.com/jyjblrd/single-propeller-drone)
 
 ![preview](https://opengraph.githubassets.com/7e4243e9ee91716071aa1cd245d2ba130701d635e9d1d270d5d3a69f9c14b349/jyjblrd/single-propeller-drone)
 
 Under-actuated drone with only one motor. Contribute to jyjblrd/single-propeller-drone development by creating an account on GitHub.
 
 ---
-### [GitHub - Twotoz/C5VRX: Ultra-minimal, zero-CPU 5.8 GHz analog FPV video receiver using ESP32-C5 Wi-Fi 6 PHY MODEM_DIAG, BitScrambler WBFM demodulation & resistor DAC CVBS · GitHub](https://github.com/Twotoz/C5VRX)
+### [GitHub - Twotoz/C5VRX](https://github.com/Twotoz/C5VRX)
 
 ![preview](https://opengraph.githubassets.com/fd483260f603d921af125490f08b007c30a4b3203e4a09bf4caab9f731713325/Twotoz/C5VRX)
 
 Ultra-minimal, zero-CPU 5.8 GHz analog FPV video receiver using ESP32-C5 Wi-Fi 6 PHY MODEM_DIAG, BitScrambler WBFM demodulation & resistor DAC CVBS - Twotoz/C5VRX
 
 ---
-### [GitHub - indecenti/NucleoOS-P4: Custom firmware / OS for the Guition JC1060P470C (JC1060P470C_I_W) ESP32-P4 7" 1024x600 touchscreen display: LVGL 9 launcher, native + WASM apps, app store, offline TTS, web companion, Wi-Fi OTA. · GitHub](https://github.com/indecenti/NucleoOS-P4)
+### [GitHub - indecenti/NucleoOS-P4](https://github.com/indecenti/NucleoOS-P4)
 
 ![preview](https://opengraph.githubassets.com/a7c340d75ad258fa1fbe1a39004c95d18eb0de455ad3a3ed266c7899e2b41130/indecenti/NucleoOS-P4)
 
 Custom firmware / OS for the Guition JC1060P470C (JC1060P470C_I_W) ESP32-P4 7" 1024x600 touchscreen display: LVGL 9 launcher, native + WASM apps, app store, offline TTS, web companion, Wi-Fi OTA. - indecenti/NucleoOS-P4
 
 ---
-### [GitHub - acelot/termtastic: Feature-rich handmade Meshtastic® console client written in Rust · GitHub](https://github.com/acelot/termtastic)
+### [GitHub - acelot/termtastic](https://github.com/acelot/termtastic)
 
 ![preview](https://opengraph.githubassets.com/bb801e4a818e8913f705449e0560b3714292eac85446e567c3da035dfcb0b471/acelot/termtastic)
 
 Feature-rich handmade Meshtastic® console client written in Rust - acelot/termtastic
 
 ---
-### [GitHub - CoretechR/PicoLab: Web-GUI Embedded Multitool · GitHub](https://github.com/CoretechR/PicoLab)
+### [GitHub - CoretechR/PicoLab](https://github.com/CoretechR/PicoLab)
 
 ![preview](https://opengraph.githubassets.com/27cecc5c83c5b0124670268952aed58a42806d8cc4cc06f6a0ae0cb37f92b7d0/CoretechR/PicoLab)
 
 Web-GUI Embedded Multitool. Contribute to CoretechR/PicoLab development by creating an account on GitHub.
 
 ---
-### [GitHub - tonylook/managents: USB desk display showing what your AI coding agents (Claude Code, OpenCode, Codex) are doing — ESP32 firmware, Go helper, 3D-printable enclosure · GitHub](https://github.com/tonylook/managents)
+### [GitHub - tonylook/managents](https://github.com/tonylook/managents)
 
 ![preview](https://opengraph.githubassets.com/ee99bca76d56c59610283f6bf7d637c36a67fc75c6b35ba3d99ed0ea809f3f5d/tonylook/managents)
 
 USB desk display showing what your AI coding agents (Claude Code, OpenCode, Codex) are doing — ESP32 firmware, Go helper, 3D-printable enclosure - tonylook/managents
 
 ---
-### [GitHub - SoMarkAI/OXR: An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training. · GitHub](https://github.com/SoMarkAI/OXR)
+### [GitHub - SoMarkAI/OXR](https://github.com/SoMarkAI/OXR)
 
 ![preview](https://opengraph.githubassets.com/a7607675b0f6968244075779830c1c7fc16c9459eecdcb2184ea328aed6614ad/SoMarkAI/OXR)
 
 An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training. - SoMarkAI/OXR
 
 ---
-### [GitHub - John-ODell/esp32-p4-rtl-sdr: RTL-SDR Blog V4 spectrum/waterfall receiver, ADS-B aircraft map and Wi-Fi/BLE scanner on the ESP32-P4 kit with the 3.5inch RPi touchscreen. Native ESP-IDF, no Linux. · GitHub](https://github.com/John-ODell/esp32-p4-rtl-sdr)
+### [GitHub - John-ODell/esp32-p4-rtl-sdr](https://github.com/John-ODell/esp32-p4-rtl-sdr)
 
 ![preview](https://opengraph.githubassets.com/8d23f2887dbc4fd1a537a291d1914b511b80c83e336c5dd7cd060d3e5fe9113b/John-ODell/esp32-p4-rtl-sdr)
 
@@ -2288,327 +2292,345 @@ RTL-SDR Blog V4 spectrum/waterfall receiver, ADS-B aircraft map and Wi-Fi/BLE sc
 ---
 ### [Legacy exchange claim checker — EtherDelta, IDEX, Token.Store, WETH](https://jlicerio.github.io/etherdelta-claims/)
 
+Seven 2016–2018 contracts still hold ETH that their users can withdraw, and EtherDelta V2 still holds ERC-20 claims. Enter an address: this page reads all of it in one public `eth_call` and shows the exact transaction that releases each claim, so you can send it from any wallet you already trust. Nothing here needs your wallet, your signature, or this page to stay online.
+
 ---
-- https://github.com/JHTheisen/TMP
+### [GitHub - JHTheisen/i2c-scanner-esp32](https://github.com/JHTheisen/i2c-scanner-esp32)
+
+![preview](https://opengraph.githubassets.com/1/JHTheisen/i2c-scanner-esp32)
+
+A simple ESP32 I2C scanner used to troubleshoot devices that are not being detected.
+
 ---
-### [GitHub - cifertech/Fennec: Handheld AM / FM / SW receiver on ESP32-S3 and SI4732. SSTV, Morse, RSSI homing, and a web remote. · GitHub](https://github.com/cifertech/Fennec)
+### [GitHub - cifertech/Fennec](https://github.com/cifertech/Fennec)
 
 ![preview](https://opengraph.githubassets.com/d6669160b5db5ac6539a6721324cc22961321f5bba1f5b83cde26b7b41f42bf8/cifertech/Fennec)
 
 Handheld AM / FM / SW receiver on ESP32-S3 and SI4732. SSTV, Morse, RSSI homing, and a web remote. - cifertech/Fennec
 
 ---
-### [GitHub - Kemerd/claude-hardware-in-the-loop: Agent-driven hardware-in-the-loop engineering method: Claude Code skill, swarm orchestration, generator-first KiCad PCB pipeline, CadQuery CAD, firmware-in-the-loop, web CAD/PCB viewer. Source-available (HIL-ASA-1.0). · GitHub](https://github.com/Kemerd/claude-hardware-in-the-loop)
+### [GitHub - Kemerd/claude-hardware-in-the-loop](https://github.com/Kemerd/claude-hardware-in-the-loop)
 
 ![preview](https://opengraph.githubassets.com/fe81e9e99d6c188a16636855579430ecf4345e6a3e7a6a531ab7236176bb73ba/Kemerd/claude-hardware-in-the-loop)
 
 Agent-driven hardware-in-the-loop engineering method: Claude Code skill, swarm orchestration, generator-first KiCad PCB pipeline, CadQuery CAD, firmware-in-the-loop, web CAD/PCB viewer. Source-available (HIL-ASA-1.0). - Kemerd/claude-hardware-in-the-loop
 
 ---
-### [LilyGoESP32Projects/t-display-dashboard at main · agarwalsarthak121/LilyGoESP32Projects · GitHub](https://github.com/agarwalsarthak121/LilyGoESP32Projects/tree/main/t-display-dashboard)
+### [GitHub - agarwalsarthak121/LilyGoESP32Projects](https://github.com/agarwalsarthak121/LilyGoESP32Projects/tree/main/t-display-dashboard)
 
 ![preview](https://opengraph.githubassets.com/2137971c803bd87f29e436ef74fca416b0d9eeabad41610f128d60d7f24860e0/agarwalsarthak121/LilyGoESP32Projects)
 
 Contribute to agarwalsarthak121/LilyGoESP32Projects development by creating an account on GitHub.
 
 ---
-### [GitHub - gilankpam/kepyur: Android analog FPV receiver on an RTL8812BU used as an SDR · GitHub](https://github.com/gilankpam/kepyur)
+### [GitHub - gilankpam/kepyur](https://github.com/gilankpam/kepyur)
 
 ![preview](https://opengraph.githubassets.com/8b23de3361b31a0a3ec747410a771a4f85f11eaa325d88baa7281a9e29951a64/gilankpam/kepyur)
 
 Android analog FPV receiver on an RTL8812BU used as an SDR - gilankpam/kepyur
 
 ---
-### [GitHub - Blacksheep909/ESP32_CRSF_Reader: Small Arduino/PlatformIO CRSF and ExpressLRS RC channel reader for ESP32 · GitHub](https://github.com/Blacksheep909/ESP32_CRSF_Reader)
+### [GitHub - Blacksheep909/ESP32_CRSF_Reader](https://github.com/Blacksheep909/ESP32_CRSF_Reader)
 
 ![preview](https://opengraph.githubassets.com/c8bd7c349da25a96d663a7c51c20e4b0ef80505941920d7c0c13225250e80e10/Blacksheep909/ESP32_CRSF_Reader)
 
 Small Arduino/PlatformIO CRSF and ExpressLRS RC channel reader for ESP32 - Blacksheep909/ESP32_CRSF_Reader
 
 ---
-### [GitHub - Blacksheep909/Domino-ESP32-Quadruped: Domino, a carbon-frame ESP32 quadruped robot with CRSF radio control, CAD/electronics notes, and Isaac Sim exploration · GitHub](https://github.com/Blacksheep909/Domino-ESP32-Quadruped)
+### [GitHub - Blacksheep909/Domino-ESP32-Quadruped](https://github.com/Blacksheep909/Domino-ESP32-Quadruped)
 
 ![preview](https://opengraph.githubassets.com/5eb04ed8df2fe0ef0a41f6c0bcaac5ded36bf1d2ebca10b2deff719ef2c2f859/Blacksheep909/Domino-ESP32-Quadruped)
 
 Domino, a carbon-frame ESP32 quadruped robot with CRSF radio control, CAD/electronics notes, and Isaac Sim exploration - Blacksheep909/Domino-ESP32-Quadruped
 
 ---
-### [GitHub - ToonVanEyck/OpenFlap: The OpenFlap project aims to create a open source, affordable split-flap display for the makers and tinkerers of the world. · GitHub](https://github.com/ToonVanEyck/OpenFlap)
+### [GitHub - ToonVanEyck/OpenFlap](https://github.com/ToonVanEyck/OpenFlap)
 
 ![preview](https://opengraph.githubassets.com/793886b4dddcc4e8b3adb862e7f70d788e45aff43db01ac352c5cacbf8d4252c/ToonVanEyck/OpenFlap)
 
 The OpenFlap project aims to create a open source, affordable split-flap display for the makers and tinkerers of the world. - ToonVanEyck/OpenFlap
 
 ---
-### [GitHub - Tomosawa/ESP32-SuperFlash: ESP32 SuperFlash is a desktop tool for flashing ESP32 firmware and data partitions. It uses Rust and egui and bundles the tools needed to build images and flash them offline. · GitHub](https://github.com/Tomosawa/ESP32-SuperFlash)
+### [GitHub - Tomosawa/ESP32-SuperFlash](https://github.com/Tomosawa/ESP32-SuperFlash)
 
 ![preview](https://opengraph.githubassets.com/153666e0d2a7d9d7a66587b83ccd88b3083efa72958af7d83f0e547d3ba87386/Tomosawa/ESP32-SuperFlash)
 
 ESP32 SuperFlash is a desktop tool for flashing ESP32 firmware and data partitions. It uses Rust and egui and bundles the tools needed to build images and flash them offline. - Tomosawa/ESP32-SuperFlash
 
 ---
-### [GitHub - adswill/OnAir-SDR: Free, open-source SDR receiver for macOS, Windows, Linux and Android, with 330+ modes: digital TV (DVB-T/T2/C/S2, ATSC 1.0/3.0, ISDB-T, DTMB), DAB+, FM/RDS, DRM, ADS-B, ACARS, AIS, weather satellites, GNSS, FT8 and ham modes, DMR/P25/TETRA, pagers and more. HackRF, RTL-SDR, Airspy, SDRplay, BladeRF, LimeSDR, Pluto, USRP. · GitHub](https://github.com/adswill/OnAir)
+### [GitHub - adswill/OnAir-SDR](https://github.com/adswill/OnAir)
 
 ![preview](https://opengraph.githubassets.com/609f4d5978be03bdf092d21530a2b87b98a3cc8a614318ccc41773d2c642db78/adswill/OnAir-SDR)
 
 Free, open-source SDR receiver for macOS, Windows, Linux and Android, with 330+ modes: digital TV (DVB-T/T2/C/S2, ATSC 1.0/3.0, ISDB-T, DTMB), DAB+, FM/RDS, DRM, ADS-B, ACARS, AIS, weather satellites, GNSS, FT8 and ham modes, DMR/P25/TETRA, pagers and more. HackRF, RTL-SDR, Airspy, SDRplay, BladeRF, LimeSDR, Pluto, USRP. - adswill/OnAir-SDR
 
 ---
-### [GitHub - bt0r/ArchangeSDR: A lightweight SDR scanner that finds people talking · GitHub](https://github.com/bt0r/ArchangeSDR)
+### [GitHub - bt0r/ArchangeSDR](https://github.com/bt0r/ArchangeSDR)
 
 ![preview](https://opengraph.githubassets.com/14e415b9656868af9bad7a2e67b1e69e7b318dc378bbc3e0748b0c54ee710f1c/bt0r/ArchangeSDR)
 
 A lightweight SDR scanner that finds people talking - bt0r/ArchangeSDR
 
 ---
-### [GitHub - kubernetes/minikube: Run Kubernetes locally · GitHub](https://github.com/kubernetes/minikube)
+### [GitHub - kubernetes/minikube](https://github.com/kubernetes/minikube)
 
 ![preview](https://opengraph.githubassets.com/4ca074f5a9ab7aac97a9396340f7bc444ae4c8e5ff3e4920005b57e0eaa8edad/kubernetes/minikube)
 
 Run Kubernetes locally. Contribute to kubernetes/minikube development by creating an account on GitHub.
 
 ---
-### [GitHub - lewtheegg/voxel-flight: An endless procedural voxel flight sim on a 64x64 OLED and an ESP32-C3 SuperMini. Vibe coded with Claude as a hardware stress test. · GitHub](https://github.com/lewtheegg/voxel-flight)
+### [GitHub - lewtheegg/voxel-flight](https://github.com/lewtheegg/voxel-flight)
 
 ![preview](https://opengraph.githubassets.com/809177a388a39f434766dac3c5ba3b8868b181c4ebcbb79e5338011142298769/lewtheegg/voxel-flight)
 
 An endless procedural voxel flight sim on a 64x64 OLED and an ESP32-C3 SuperMini. Vibe coded with Claude as a hardware stress test. - lewtheegg/voxel-flight
 
 ---
-### [GitHub - Hansolox80/a1-mini-pen-plotter: Cross-platform desktop application (Windows, Linux, macOS) for converting SVGs into optimized G-code for Bambu Lab A1 Mini pen plotting. · GitHub](https://github.com/Hansolox80/a1-mini-pen-plotter)
+### [GitHub - Hansolox80/a1-mini-pen-plotter](https://github.com/Hansolox80/a1-mini-pen-plotter)
 
 ![preview](https://opengraph.githubassets.com/7cf1da11d858f2210518a65910eec8aa6556942a3b8d238d567604c23decdb1d/Hansolox80/a1-mini-pen-plotter)
 
 Cross-platform desktop application (Windows, Linux, macOS) for converting SVGs into optimized G-code for Bambu Lab A1 Mini pen plotting. - Hansolox80/a1-mini-pen-plotter
 
 ---
-### [GitHub - gdx54/vectorio: Rust desktop app for pen plotters: vector drawing, generative scenes, 3D models, composable rendering passes, and SVG output. · GitHub](https://github.com/gdx54/vectorio)
+### [GitHub - gdx54/vectorio](https://github.com/gdx54/vectorio)
 
 ![preview](https://opengraph.githubassets.com/12de045c7e989187b9f786d184fbe73e7b6ac599181cda38d0f3a2bd457b59c1/gdx54/vectorio)
 
 Rust desktop app for pen plotters: vector drawing, generative scenes, 3D models, composable rendering passes, and SVG output. - gdx54/vectorio
 
 ---
-### [GitHub - Soorya-John/ParqFpV: 3D FPV quad simulator for the RadioMaster Pocket and EdgeTX · GitHub](https://github.com/Soorya-John/ParqFpV)
+### [GitHub - Soorya-John/ParqFpV](https://github.com/Soorya-John/ParqFpV)
 
 ![preview](https://opengraph.githubassets.com/c282c8a6cb9831176dcab18ee6fef52fbf878a9dba74051c40bf4f6b288216b2/Soorya-John/ParqFpV)
 
 3D FPV quad simulator for the RadioMaster Pocket and EdgeTX - Soorya-John/ParqFpV
 
 ---
-### [GitHub - Aran404/SpotAPI: Typed async Spotify tools for Python, built on Spotify’s private API. Search public data without an API key, control playback without Premium, and build catalogue, playlist and player apps. · GitHub](https://github.com/Aran404/SpotAPI)
+### [GitHub - Aran404/SpotAPI](https://github.com/Aran404/SpotAPI)
 
 ![preview](https://repository-images.githubusercontent.com/822679171/47362fe7-8285-470c-b2e0-b90a4c93711c)
 
 Typed async Spotify tools for Python, built on Spotify’s private API. Search public data without an API key, control playback without Premium, and build catalogue, playlist and player apps. - Aran404/SpotAPI
 
 ---
-### [GitHub - lexifina/italy-law: Italy: law history, one commit per law taking effect (sources so far) · Part of global law · GitHub](https://github.com/lexifina/italy-law)
+### [GitHub - lexifina/italy-law: Italy](https://github.com/lexifina/italy-law)
 
 ![preview](https://opengraph.githubassets.com/5da08fe73dc61ae701a34d457b9eb777b9871275d7abba4cc886d0bcac57920a/lexifina/italy-law)
 
 Italy: law history, one commit per law taking effect (sources so far) · Part of global law - lexifina/italy-law
 
 ---
-### [GitHub - ahmeabd/italia-corpus: A continuously updated, machine-readable corpus of Italian legislation. Clean structure, versioned updates, and ready-to-use data for parsing, search, and analysis. · GitHub](https://github.com/ahmeabd/italia-corpus)
+### [GitHub - ahmeabd/italia-corpus](https://github.com/ahmeabd/italia-corpus)
 
 ![preview](https://repository-images.githubusercontent.com/1214533192/92bad3e7-e483-4e9a-85a4-0ceeddc04d18)
 
 A continuously updated, machine-readable corpus of Italian legislation. Clean structure, versioned updates, and ready-to-use data for parsing, search, and analysis. - ahmeabd/italia-corpus
 
 ---
-### [GitHub - adellorto/normattiva-mcp: MCP server for the Normattiva Italian legislation API · GitHub](https://github.com/adellorto/normattiva-mcp)
+### [GitHub - adellorto/normattiva-mcp](https://github.com/adellorto/normattiva-mcp)
 
 ![preview](https://opengraph.githubassets.com/b297c9c68a9c3dfa82745d80015a9e41b4a6ad1db8aaa132fad25aa456462147/adellorto/normattiva-mcp)
 
 MCP server for the Normattiva Italian legislation API - adellorto/normattiva-mcp
 
 ---
-- https://github.com/legalize-dev/legalize-it/tree/main/it
+### [Github - legalize-dev/legalize-it](https://github.com/legalize-dev/legalize-it/)
+
+![preview](https://opengraph.githubassets.com/1/legalize-dev/legalize-it)
+
+Italia — legislazione in Markdown, sotto controllo di versione come repository git.
+
+Ogni legge è un file; ogni riforma è un commit datato alla data ufficiale di pubblicazione reale. Il `git log` di qualsiasi legge ne mostra la storia completa: quando è stata promulgata, quali articoli sono cambiati e per effetto di quale norma.
+
+Il repository raccoglie la legislazione statale italiana consolidata pubblicata su Normattiva. L'ambito della versione 1 comprende: Costituzione, leggi costituzionali, leggi ordinarie, decreti legislativi, decreti-legge, decreti del Presidente della Repubblica (DPR), decreti del Presidente del Consiglio dei Ministri (DPCM) e decreti. La cronologia delle riforme è ricostruita seguendo le versioni temporali (vigenza) di ciascun articolo: ogni data di inizio vigenza successiva alla prima genera un commit di riforma datato. Le immagini sono escluse.
+
 ---
-### [GitHub - TheUnkn0wnC0DE/ESP32-OS: KolibriOS-compatible operating system running natively on the ESP32-P4. Touch only, Wi-Fi 6, browser with JavaScript. · GitHub](https://github.com/TheUnkn0wnC0DE/ESP32-OS)
+### [GitHub - TheUnkn0wnC0DE/ESP32-OS](https://github.com/TheUnkn0wnC0DE/ESP32-OS)
 
 ![preview](https://repository-images.githubusercontent.com/1467704246/9be6dfd9-1d1d-4126-90d5-1a42e1a4e7d4)
 
 KolibriOS-compatible operating system running natively on the ESP32-P4. Touch only, Wi-Fi 6, browser with JavaScript. - TheUnkn0wnC0DE/ESP32-OS
 
 ---
-### [GitHub - andreax79/tabboz: Tabboz Simulator · GitHub](https://github.com/andreax79/tabboz)
+### [GitHub - andreax79/tabboz](https://github.com/andreax79/tabboz)
 
 ![preview](https://opengraph.githubassets.com/19919833f6885271f1b61143fb0f453bf203f1c1a9cbf4f649caaf6e198e0750/andreax79/tabboz)
 
 Tabboz Simulator. Contribute to andreax79/tabboz development by creating an account on GitHub.
 
 ---
-### [GitHub - kaushikray2/TraceMaker at phase-2-end · GitHub](https://github.com/kaushikray2/TraceMaker/tree/phase-2-end)
+### [GitHub - kaushikray2/TraceMaker](https://github.com/kaushikray2/TraceMaker/tree/phase-2-end)
 
 ![preview](https://opengraph.githubassets.com/45863cbff01ba202a6d1bbf81e72c5026a2a052e1ffa67ccd5ffe97a088168ea/kaushikray2/TraceMaker)
 
 Contribute to kaushikray2/TraceMaker development by creating an account on GitHub.
 
 ---
-### [GitHub - TheOddSock/pi5-wifi-sdr: Using the Raspberry Pi 5 onboard Wi-Fi chip (BCM43455c0) as a receive-only SDR: 833 kSPS continuous I/Q streaming, 20/80 MSPS snapshots, and Bluetooth LE reception. · GitHub](https://github.com/TheOddSock/pi5-wifi-sdr)
+### [GitHub - TheOddSock/pi5-wifi-sdr](https://github.com/TheOddSock/pi5-wifi-sdr)
 
 ![preview](https://opengraph.githubassets.com/a0d7a7bcd13a948f622f78110a4e506c5a1fbc6dc218addccfa497a33154268c/TheOddSock/pi5-wifi-sdr)
 
 Using the Raspberry Pi 5 onboard Wi-Fi chip (BCM43455c0) as a receive-only SDR: 833 kSPS continuous I/Q streaming, 20/80 MSPS snapshots, and Bluetooth LE reception. - TheOddSock/pi5-wifi-sdr
 
 ---
-### [GitHub - grapedjuice/ytm-rs: Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. · GitHub](https://github.com/grapedjuice/ytm-rs)
+### [GitHub - grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs)
 
 ![preview](https://opengraph.githubassets.com/5a77df2f390c9b6db3dd77105262f6b9a3a90e1fc42456082e357439dcd076b5/grapedjuice/ytm-rs)
 
 Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. - grapedjuice/ytm-rs
 
 ---
-### [GitHub - affaan-m/ECC: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. · GitHub](https://github.com/affaan-m/ECC)
+### [GitHub - affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 ![preview](https://opengraph.githubassets.com/b1cbefd674920ba25a0e583f50a8ed3599776510fa3f3fbe123b90beddc07201/affaan-m/ECC)
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. - affaan-m/ECC
 
 ---
-### [GitHub - hdhrgit/channelstv · GitHub](https://github.com/hdhrgit/channelstv)
+### [GitHub - hdhrgit/channelstv](https://github.com/hdhrgit/channelstv)
 
 ![preview](https://opengraph.githubassets.com/5d31cd1aa2226528830f8d827a9c86241d6ae4f9527b67e9b9172d81a43b1373/hdhrgit/channelstv)
 
 Contribute to hdhrgit/channelstv development by creating an account on GitHub.
 
 ---
-### [GitHub - DeadTomGC/seeker · GitHub](https://github.com/DeadTomGC/seeker/)
+### [GitHub - DeadTomGC/seeker](https://github.com/DeadTomGC/seeker/)
 
 ![preview](https://opengraph.githubassets.com/0deea3c2ebe64cbd4cb04f898284bd7cafdb0572f8cd1582011adc5705446825/DeadTomGC/seeker)
 
 Contribute to DeadTomGC/seeker development by creating an account on GitHub.
 
 ---
-### [GitHub - acelot/termtastic: Feature-rich handmade Meshtastic® console client written in Rust · GitHub](https://github.com/acelot/termtastic)
+### [GitHub - acelot/termtastic](https://github.com/acelot/termtastic)
 
 ![preview](https://opengraph.githubassets.com/bb801e4a818e8913f705449e0560b3714292eac85446e567c3da035dfcb0b471/acelot/termtastic)
 
 Feature-rich handmade Meshtastic® console client written in Rust - acelot/termtastic
 
 ---
-### [GitHub - codewitch-honey-crisis/clubhouse_www: A demo of a React website and configuration portal on an ESP-01 · GitHub](https://github.com/codewitch-honey-crisis/clubhouse_www)
+### [GitHub - codewitch-honey-crisis/clubhouse_www](https://github.com/codewitch-honey-crisis/clubhouse_www)
 
 ![preview](https://opengraph.githubassets.com/8090da66348f0aff477b300d60e6c6e148cddaee7d5d1cbf7c976fc7870c6334/codewitch-honey-crisis/clubhouse_www)
 
 A demo of a React website and configuration portal on an ESP-01 - codewitch-honey-crisis/clubhouse_www
 
 ---
-### [GitHub - EunJiGil/x1clip: Turn any eyeglasses into AI glasses · GitHub](https://github.com/EunJiGil/x1clip)
+### [GitHub - EunJiGil/x1clip](https://github.com/EunJiGil/x1clip)
 
 ![preview](https://opengraph.githubassets.com/49de7887f5c437746db65af5855fb0d1bdcb86a49b1072f4f776790e7a7ecbce/EunJiGil/x1clip)
 
 Turn any eyeglasses into AI glasses. Contribute to EunJiGil/x1clip development by creating an account on GitHub.
 
 ---
-### [GitHub - derdacavga/pocket-size-Ai-assistant: this project compelately free and open source. Based Esp32 C3 · GitHub](https://github.com/derdacavga/pocket-size-Ai-assistant)
+### [GitHub - derdacavga/pocket-size-Ai-assistant](https://github.com/derdacavga/pocket-size-Ai-assistant)
 
 ![preview](https://opengraph.githubassets.com/8e53b029d828ccea9dee197679a0ad99fa0fa3e8c6513c822e105457d7cc9c6e/derdacavga/pocket-size-Ai-assistant)
 
-this project compelately free and open source. Based Esp32 C3 - derdacavga/pocket-size-Ai-assistant
+The AI model runs on Hugging Face, while the ESP32-C3 works as a client handling voice input and real-time AI audio response. - derdacavga/pocket-size-Ai-assistant
 
 ---
-### [GitHub - sjacksonhodum/prs-fc: PRS-FC rocket flight computer: browser configurator, simulator, STM32 firmware, LoRa ground station · GitHub](https://github.com/sjacksonhodum/prs-fc)
+### [GitHub - sjacksonhodum/prs-fc](https://github.com/sjacksonhodum/prs-fc)
 
 ![preview](https://opengraph.githubassets.com/1cc8e862517346b880aa5950ea0d0711da9534d5110bf84697acc8ba812ac621/sjacksonhodum/prs-fc)
 
 PRS-FC rocket flight computer: browser configurator, simulator, STM32 firmware, LoRa ground station - sjacksonhodum/prs-fc
 
 ---
-### [GitHub - himique/Reversed_G255W · GitHub](https://github.com/himique/Reversed_G255W)
+### [GitHub - himique/Reversed_G255W](https://github.com/himique/Reversed_G255W)
 
 ![preview](https://opengraph.githubassets.com/93448512e6e4728f8a286640662ff5f9cb346a7d4b1b9ba12eb38c23a9574096/himique/Reversed_G255W)
 
 Contribute to himique/Reversed_G255W development by creating an account on GitHub.
 
 ---
-### [GitHub - Mcstarcoin/PocketCHIP_re-flasher: This is a Pocketchip re-flasher tool that helps make the nand flash a breeze, no more need to have a masters degree in underwater basket programming just so we can play pico 8. · GitHub](https://github.com/Mcstarcoin/PocketCHIP_re-flasher)
+### [GitHub - Mcstarcoin/PocketCHIP_re-flasher](https://github.com/Mcstarcoin/PocketCHIP_re-flasher)
 
 ![preview](https://opengraph.githubassets.com/afe91415b64f80a23657c687e447bfd710cbe14099da8d1f64b71af8cd07a088/Mcstarcoin/PocketCHIP_re-flasher)
 
 This is a Pocketchip re-flasher tool that helps make the nand flash a breeze, no more need to have a masters degree in underwater basket programming just so we can play pico 8. - Mcstarcoin/PocketCHIP_re-flasher
 
 ---
-### [GitHub - datasurfer82/r1-muse: Community app that runs Muse on a Rabbit R1 (unofficial) · GitHub](https://github.com/datasurfer82/r1-muse)
+### [GitHub - datasurfer82/r1-muse](https://github.com/datasurfer82/r1-muse)
 
 ![preview](https://opengraph.githubassets.com/1dd241483c79dfdc8fc4ba2be0ae4317d9051d5200443004db8325f827aa8331/datasurfer82/r1-muse)
 
 Community app that runs Muse on a Rabbit R1 (unofficial) - datasurfer82/r1-muse
 
 ---
-### [GitHub - foxt/chip-alpine · GitHub](https://github.com/foxt/chip-alpine/)
+### [GitHub - foxt/chip-alpine](https://github.com/foxt/chip-alpine/)
 
 ![preview](https://opengraph.githubassets.com/cf0df3262ceba8c586ea3adeaa7ee7896bbc87de0612ddeb1c1e65f01bae4591/foxt/chip-alpine)
 
-Contribute to foxt/chip-alpine development by creating an account on GitHub.
+Port of Alpine Linux to the Next Thing Co. C.H.I.P.
+
+Largly based on work by [Ben Young/computermouth](https://github.com/computermouth), who's [x-chip-os](https://github.com/nextthingco/x-chip-os) provided headless Alpine images, and graphical/pocket Debian images. My work was basically just merging the PocketCHIP files from the Debian packages over to Alpine. - foxt/chip-alpine 
 
 ---
 ### [GitHub - limengdu/xiao-esp32c5-labs · GitHub](https://github.com/limengdu/xiao-esp32c5-labs)
 
 ![preview](https://opengraph.githubassets.com/8e039944d1cd0d8aa0076b533739abaafe7c79c9cc1b070cbe1c2f5ea73ffb98/limengdu/xiao-esp32c5-labs)
 
-Contribute to limengdu/xiao-esp32c5-labs development by creating an account on GitHub.
+A dual-MCU 5 GHz hallway camera and Home Assistant telemetry terminal built on **Seeed Studio reTerminal D1001 (`ESP32-P4`)** and **XIAO ESP32-C5 (`ESPHome`)**. -  limengdu/xiao-esp32c5-labs 
 
 ---
-### [GitHub - opendataloader-project/opendataloader-pdf: PDF Parser for AI-ready data. Open-source. · GitHub](https://github.com/opendataloader-project/opendataloader-pdf)
+### [GitHub - opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 
 ![preview](https://opengraph.githubassets.com/94fdc82540312af21d7bd4d30ec9fa1734518f266dc29f7162078c6836e49080/opendataloader-project/opendataloader-pdf)
 
 PDF Parser for AI-ready data. Open-source. Contribute to opendataloader-project/opendataloader-pdf development by creating an account on GitHub.
 
 ---
-### [GitHub - rev-/LightAir: An open source and DIY laser tag game · GitHub](https://github.com/rev-/LightAir)
+### [GitHub - rev-/LightAir](https://github.com/rev-/LightAir)
 
 ![preview](https://opengraph.githubassets.com/0cb3396ea6c22b09313936eb82761008b8593de5374ee660e0362f9c11c70a0f/rev-/LightAir)
 
-An open source and DIY laser tag game. Contribute to rev-/LightAir development by creating an account on GitHub.
+An open source and DIY laser tag game. - rev-/LightAir 
 
 ---
-### [GitHub - georgewoodall82/lv-studio: Visual UI designer for LVGL 9 in Rust: real-LVGL preview, C export for LVGL 9.0-9.6, MCP server for AI agents · GitHub](https://github.com/georgewoodall82/lv-studio)
+### [GitHub - georgewoodall82/lv-studio](https://github.com/georgewoodall82/lv-studio)
 
 ![preview](https://opengraph.githubassets.com/d2c9456714800e5490725e0350c986864a33ee8fba34f776e51ed6a584a99c0e/georgewoodall82/lv-studio)
 
 Visual UI designer for LVGL 9 in Rust: real-LVGL preview, C export for LVGL 9.0-9.6, MCP server for AI agents - georgewoodall82/lv-studio
 
 ---
-### [GitHub - 0x796935/AnalG3N: Open Source G3/N3 Analog Platform · GitHub](https://github.com/0x796935/AnalG3N)
+### [GitHub - 0x796935/AnalG3N](https://github.com/0x796935/AnalG3N)
 
 ![preview](https://opengraph.githubassets.com/05eb14846296ed9b8f694462a915ffe99f005d58d7e0bcae914939d6a15ad5d7/0x796935/AnalG3N)
 
 Open Source G3/N3 Analog Platform. Contribute to 0x796935/AnalG3N development by creating an account on GitHub.
 
 ---
-### [GitHub - yrlmz14/MacOS-on-Raspberry-Pi · GitHub](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi)
+### [GitHub - yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi)
 
 ![preview](https://opengraph.githubassets.com/b56838b5aca201d9c853930174cf639ed2a796bc7dca1fee8b2e3cb3a42467b2/yrlmz14/MacOS-on-Raspberry-Pi)
 
 Contribute to yrlmz14/MacOS-on-Raspberry-Pi development by creating an account on GitHub.
 
 ---
-### [GitHub - cadman86/Kanekata: Free, offline reverse-engineering co-pilot for Autodesk Fusion: 3D scan to native, editable CAD. Your scans never leave your PC. · GitHub](https://github.com/cadman86/Kanekata)
+### [GitHub - cadman86/Kanekata](https://github.com/cadman86/Kanekata)
 
 ![preview](https://repository-images.githubusercontent.com/1486767228/cd134523-3944-435f-8d59-233200cff8d4)
 
 Free, offline reverse-engineering co-pilot for Autodesk Fusion: 3D scan to native, editable CAD. Your scans never leave your PC. - cadman86/Kanekata
 
 ---
-### [GitHub - magpie-printer/magpie: An Open Source CoreXY 3D Printer · GitHub](https://github.com/magpie-printer/magpie/tree/main)
+### [GitHub - magpie-printer/magpie](https://github.com/magpie-printer/magpie/tree/main)
 
 ![preview](https://opengraph.githubassets.com/9ea322866c3cc4dd553d2347d54e1e1470e8b7eced02725d2a2b8c4b39d1c290/magpie-printer/magpie)
 
 An Open Source CoreXY 3D Printer. Contribute to magpie-printer/magpie development by creating an account on GitHub.
 
 ---
-### [GitHub - keivalya/mango: Describe a robot. Build it. · GitHub](https://github.com/keivalya/mango)
+### [GitHub - keivalya/mango](https://github.com/keivalya/mango)
 
 ![preview](https://opengraph.githubassets.com/645645164de8b2d782ef6d57e80e6587fd3b993f01c67b6ef9fe99dc36e977c6/keivalya/mango)
 
-Describe a robot. Build it. Contribute to keivalya/mango development by creating an account on GitHub.
+Mango turns a plain-language idea into a 3D robot design, checks that the parts fit and that it moves the way you asked, and gives you the files to build it. - keivalya/mango 
 
 ---
-### [GitHub - debpalash/VoiceStudio: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. · GitHub](https://github.com/debpalash/VoiceStudio)
+### [GitHub - debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
 ![preview](https://repository-images.githubusercontent.com/1206390571/fd6851a0-4e36-4541-a76c-2ad84935d0bc)
 
@@ -2622,147 +2644,152 @@ VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice clo
 rabbit r1 custom development - rabbit bunleashed. haretic has 58 repositories available. Follow their code on GitHub.
 
 ---
-### [ZoneRobotics/ZRTankMini at main · zonemikel/ZoneRobotics · GitHub](https://github.com/zonemikel/ZoneRobotics/tree/main/ZRTankMini)
+### [GitHub - zonemikel/ZoneRobotics](https://github.com/zonemikel/ZoneRobotics/tree/main/ZRTankMini)
 
 ![preview](https://opengraph.githubassets.com/173b6f5dd82c48cf71ef32aa6919421ee923dcdb9b8d51cd0d1b98f1f22089a9/zonemikel/ZoneRobotics)
 
-Contribute to zonemikel/ZoneRobotics development by creating an account on GitHub.
+Compact tank build powered by two continuous rotation servos, a 3.7V 250mAh LiPo battery, and a ZRSense head unit (ESP32-S3 Sense on the ZRSense carrier board). -  zonemikel/ZoneRobotics 
 
 ---
-### [GitHub - Xtardy/tinypawn: Searchless chess transformers on a $2 ESP8266 and an ESP32-S3: one forward pass per move, no search, ~1730 on Lichess · GitHub](https://github.com/Xtardy/tinypawn)
+### [GitHub - Xtardy/tinypawn](https://github.com/Xtardy/tinypawn)
 
 ![preview](https://repository-images.githubusercontent.com/1493766592/87c1c8b7-6337-44a2-9214-fa3f675192a0)
 
 Searchless chess transformers on a $2 ESP8266 and an ESP32-S3: one forward pass per move, no search, ~1730 on Lichess - Xtardy/tinypawn
 
 ---
-### [GitHub - TheOGHuzzi/TorrentX · GitHub](https://github.com/TheOGHuzzi/TorrentX)
+### [GitHub - TheOGHuzzi/TorrentX](https://github.com/TheOGHuzzi/TorrentX)
 
 ![preview](https://opengraph.githubassets.com/239889b6fdfd1b8da9d56b5adbae571ff05b703df106d0ffa54e81b5a121f1e2/TheOGHuzzi/TorrentX)
 
 Contribute to TheOGHuzzi/TorrentX development by creating an account on GitHub.
 
 ---
-### [GitHub - jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. · GitHub](https://github.com/jonathanmuller/NoModem)
+### [GitHub - jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
 
 ![preview](https://opengraph.githubassets.com/4d44818fd6ad9e8b68cda100fe8cb60f4d2bc958dc028d714435e1504b292380/jonathanmuller/NoModem)
 
 LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner. - jonathanmuller/NoModem
 
 ---
-### [GitHub - alienlang/alien · GitHub](https://github.com/alienlang/alien)
+### [GitHub - alienlang/alien](https://github.com/alienlang/alien)
 
 ![preview](https://opengraph.githubassets.com/a2941090080d6cec53fbf1ccb6104f2bd34ddeae86bbea0a4bc94cc8fbc7d6cc/alienlang/alien)
 
 Contribute to alienlang/alien development by creating an account on GitHub.
 
 ---
-### [GitHub - getoxide/oxide: A terminal for software engineers · GitHub](https://github.com/getoxide/oxide)
+### [GitHub - getoxide/oxide](https://github.com/getoxide/oxide)
 
 ![preview](https://opengraph.githubassets.com/06dcd5798b8597f284dfc1feda56f0bcf8508524ad0a67deb88170477a500a8a/getoxide/oxide)
 
-A terminal for software engineers. Contribute to getoxide/oxide development by creating an account on GitHub.
+**A terminal app that knows your GitHub Projects.** Your own shells, grouped by Project, with its issues, pull requests and files one click away. No account, no telemetry. - getoxide/oxide 
 
 ---
-### [GitHub - emrealtindag/ai-path: Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up. · GitHub](https://github.com/emrealtindag/ai-path)
+### [GitHub - emrealtindag/ai-path](https://github.com/emrealtindag/ai-path)
 
 ![preview](https://opengraph.githubassets.com/c1431a2d213a89d6884c255ae79e3116dac0d0393564b3e560d4e693e9e5169e/emrealtindag/ai-path)
 
 Free, Open Source. in an era where almost everything is generated by ai, i genuinely want to learn how things work from the ground up. - emrealtindag/ai-path
 
 ---
-### [GitHub - arm/device-connect: An open-source protocol by Arm for connecting devices, robots, and AI agents · GitHub](https://github.com/arm/device-connect)
+### [GitHub - arm/device-connect](https://github.com/arm/device-connect)
 
 ![preview](https://opengraph.githubassets.com/dfc366d252723a6efb2ab0f96693586aaf02851c5439357dbd72c7ed70a2f4ca/arm/device-connect)
 
 An open-source protocol by Arm for connecting devices, robots, and AI agents - arm/device-connect
 
 ---
-### [GitHub - luispl77/emwaver: EMWaver — AI electronics workbench, open-hardware STM32 USB-MIDI IR + 433 MHz board, firmware, native apps, and MCU skills · GitHub](https://github.com/luispl77/emwaver)
+### [GitHub - luispl77/emwaver](https://github.com/luispl77/emwaver)
 
 ![preview](https://opengraph.githubassets.com/4899ff9e4282172091cfbc0aabf9e1d9b2456e79130f7c819a6c25b0ba1aed52/luispl77/emwaver)
 
 EMWaver — AI electronics workbench, open-hardware STM32 USB-MIDI IR + 433 MHz board, firmware, native apps, and MCU skills - luispl77/emwaver
 
 ---
-### [GitHub - jovemlcxx/pocketMiSTer · GitHub](https://github.com/jovemlcxx/pocketMiSTer)
+### [GitHub - jovemlcxx/pocketMiSTer](https://github.com/jovemlcxx/pocketMiSTer)
 
 ![preview](https://opengraph.githubassets.com/8853ef1c21b1472cfa0e4a8b120fe01c13bb52757f29cb98c1a65195d3a14c76/jovemlcxx/pocketMiSTer)
 
 Contribute to jovemlcxx/pocketMiSTer development by creating an account on GitHub.
 
 ---
-### [GitHub - atopile/atopile: Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version control and collaboration in hardware; starting with electronics ⚡️ · GitHub](https://share.google/pbVsVx5WC1GZOfn7w)
+### [GitHub - atopile/atopile](https://share.google/pbVsVx5WC1GZOfn7w)
 
 ![preview](https://opengraph.githubassets.com/6efe1cd30baf65defd776d9a752ddbfeac6ba064f361d2eef64ee76968fc548d/atopile/atopile)
 
 Design circuit boards with code! ✨ Get software-like design reuse 🚀, validation, version control and collaboration in hardware; starting with electronics ⚡️ - atopile/atopile
 
 ---
-### [GitHub - POWER-PILL/ASCII-Aquarium: ASCII Aquarium turns your Cheap Yellow Display into an tiny animated ASCII fish tank. It renders a live aquarium scene with animated fish, bubbles, swaying seaweed, tap-to-feed food flakes, occasional octopus & seahorse visitors, selectable backgrounds, preferences, optional Wi-Fi clock sync, & More! · GitHub](https://share.google/931cEz6dM93dU6XGb)
+### [GitHub - POWER-PILL/ASCII-Aquarium](https://share.google/931cEz6dM93dU6XGb)
 
 ![preview](https://opengraph.githubassets.com/7e4542305cf88a32d7adaa672a5cc0538dcd5b4466ae4fce1e3c6f6a8d12504b/POWER-PILL/ASCII-Aquarium)
 
-ASCII Aquarium turns your Cheap Yellow Display into an tiny animated ASCII fish tank. It renders a live aquarium scene with animated fish, bubbles, swaying seaweed, tap-to-feed food flakes, occasional octopus & seahorse visitors, selectable backgrounds, preferences, optional Wi-Fi clock sync, & More! - POWER-PILL/ASCII-Aquarium### [GitHub - scerstt/PlayRX: Low Latency FPV Analog & HDZero Receiver for Windows, Linux & Mac using USB Wifi Dongles! · GitHub](https://github.com/scerstt/PlayRX)
+ASCII Aquarium turns your Cheap Yellow Display into an tiny animated ASCII fish tank. It renders a live aquarium scene with animated fish, bubbles, swaying seaweed, tap-to-feed food flakes, occasional octopus & seahorse visitors, selectable backgrounds, preferences, optional Wi-Fi clock sync, & More! - POWER-PILL/ASCII-Aquarium
+
+---
+### [GitHub - scerstt/PlayRX](https://github.com/scerstt/PlayRX)
 
 ![preview](https://opengraph.githubassets.com/4b93c0fa9a5a9221a4e11a05a761156b6ce04b74c12bb2245abd3c4527c3f27f/scerstt/PlayRX)
 
 Low Latency FPV Analog & HDZero Receiver for Windows, Linux & Mac using USB Wifi Dongles! - scerstt/PlayRX
 
 ---
-### [GitHub - corki1337/wifi-fpv: Watch analog 5.8 GHz FPV video with your PC's built-in MediaTek Wi-Fi card · GitHub](https://github.com/corki1337/wifi-fpv)
+### [GitHub - corki1337/wifi-fpv](https://github.com/corki1337/wifi-fpv)
 
 ![preview](https://opengraph.githubassets.com/772570666daa4e5c59e39a4136e808ad56d56962ef5a34c5e3b47b0268209438/corki1337/wifi-fpv)
 
 Watch analog 5.8 GHz FPV video with your PC's built-in MediaTek Wi-Fi card - corki1337/wifi-fpv
 
 ---
-### [GitHub - hridaya423/kelvin: PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents. · GitHub](https://github.com/hridaya423/kelvin)
+### [GitHub - hridaya423/kelvin](https://github.com/hridaya423/kelvin)
 
 ![preview](https://repository-images.githubusercontent.com/1482564197/6f0a9130-ac5c-45c6-8dd3-0f07da1041df)
 
 PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents. - hridaya423/kelvin
 
 ---
-### [GitHub - opengeos/RustGIS: A fast, free and open-source GIS in pure Rust. · GitHub](https://github.com/opengeos/RustGIS)
+### [GitHub - opengeos/RustGIS](https://github.com/opengeos/RustGIS)
 
 ![preview](https://repository-images.githubusercontent.com/1413549354/bb27ba2f-4b20-4353-9d18-414f27e203a2)
 
 A fast, free and open-source GIS in pure Rust. Contribute to opengeos/RustGIS development by creating an account on GitHub.
 
 ---
-### [GitHub - lilyanAhmetoglu/fde-interview-handbook · GitHub](https://github.com/lilyanAhmetoglu/fde-interview-handbook)
+### [GitHub - lilyanAhmetoglu/fde-interview-handbook](https://github.com/lilyanAhmetoglu/fde-interview-handbook)
 
 ![preview](https://opengraph.githubassets.com/40b3734142a16be6150463537885f1d995e2d442f880e8b77a3971f6931028bb/lilyanAhmetoglu/fde-interview-handbook)
 
-Contribute to lilyanAhmetoglu/fde-interview-handbook development by creating an account on GitHub.
+The Forward Deployed Engineer Interview Handbook.  From the basics to the final round, for any company. Lilyan Aldimashki, with the help of Claude. - lilyanAhmetoglu/fde-interview-handbook 
 
 ---
 ### [Introduction - Rust for C/C++ Programmers](https://microsoft.github.io/RustTraining/c-cpp-book/)
 
+Rust Bootstrap Course for C/C++ Programmers
+
 ---
-### [GitHub - LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN. · GitHub](https://github.com/LewisOrton/tailremote)
+### [GitHub - LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
 
 ![preview](https://opengraph.githubassets.com/d83a777070bd66ebf51c19b79c99d8ae1c87e3599658897ac51b5d8649b70ff9/LewisOrton/tailremote)
 
 The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN. - LewisOrton/tailremote
 
 ---
-### [GitHub - mtesp32/game: A tiny open city for tiny devices · GitHub](https://github.com/mtesp32/game)
+### [GitHub - mtesp32/game: A tiny open city for tiny devices](https://github.com/mtesp32/game)
 
 ![preview](https://opengraph.githubassets.com/b9e131c443d4930fbc635d2f5fa0ec2c15ba4763c76b0f55b7e0ab711ed49aed/mtesp32/game)
 
-A tiny open city for tiny devices. Contribute to mtesp32/game development by creating an account on GitHub.
+A tiny open city for tiny devices. - mtesp32/game development 
 
 ---
-### [GitHub - chinderdelis/ghostesp-esp32-c3-supermini: GhostESP for ESP32-C3 Super Mini (OLED and screenless): firmware and web flasher · GitHub](https://github.com/chinderdelis/ghostesp-esp32-c3-supermini)
+### [GitHub - chinderdelis/ghostesp-esp32-c3-supermini](https://github.com/chinderdelis/ghostesp-esp32-c3-supermini)
 
 ![preview](https://opengraph.githubassets.com/3fd38e28bfea3e39681cb31c6364d0ba5d3737aa6d6ddd5c1021c9ea85b43cf7/chinderdelis/ghostesp-esp32-c3-supermini)
 
 GhostESP for ESP32-C3 Super Mini (OLED and screenless): firmware and web flasher - chinderdelis/ghostesp-esp32-c3-supermini
 
 ---
-### [GitHub - ShisatoYano/AutonomousVehicleControlBeginnersGuide: Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows chapter by chapter. · GitHub](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
+### [GitHub - ShisatoYano/AutonomousVehicleControlBeginnersGuide: Learn autonomous driving by building it](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
 
 ![preview](https://repository-images.githubusercontent.com/509475567/de35e912-300d-46d7-a4f7-c082e87cd79d)
 
@@ -2776,7 +2803,7 @@ Learn autonomous driving by building it: Python simulations and an open textbook
 Learn autonomous driving by building it: Python simulations and an open textbook of self-driving car algorithms (localization, mapping, path planning, path t...
 
 ---
-### [GitHub - HoarderSam/ChiplessLRS: An ExpressLRS receiver with no radio chip · GitHub](https://github.com/HoarderSam/ChiplessLRS)
+### [GitHub - HoarderSam/ChiplessLRS](https://github.com/HoarderSam/ChiplessLRS)
 
 ![preview](https://opengraph.githubassets.com/90144536ea6692b3198570a7bdd8a472ab7d3ee666c790482f7984a3138c79ce/HoarderSam/ChiplessLRS)
 
