@@ -2755,3 +2755,31 @@ The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultr
 A tiny open city for tiny devices. Contribute to mtesp32/game development by creating an account on GitHub.
 
 ---
+### [GitHub - chinderdelis/ghostesp-esp32-c3-supermini: GhostESP for ESP32-C3 Super Mini (OLED and screenless): firmware and web flasher · GitHub](https://github.com/chinderdelis/ghostesp-esp32-c3-supermini)
+
+![preview](https://opengraph.githubassets.com/3fd38e28bfea3e39681cb31c6364d0ba5d3737aa6d6ddd5c1021c9ea85b43cf7/chinderdelis/ghostesp-esp32-c3-supermini)
+
+GhostESP for ESP32-C3 Super Mini (OLED and screenless): firmware and web flasher - chinderdelis/ghostesp-esp32-c3-supermini
+
+---
+### [GitHub - ShisatoYano/AutonomousVehicleControlBeginnersGuide: Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows chapter by chapter. · GitHub](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
+
+![preview](https://repository-images.githubusercontent.com/509475567/de35e912-300d-46d7-a4f7-c082e87cd79d)
+
+Learn autonomous driving by building it: Python simulations and an open textbook where one self-driving system grows chapter by chapter. - ShisatoYano/AutonomousVehicleControlBeginnersGuide
+
+---
+### [Autonomous Vehicle Control Beginners Guide](https://shisatoyano.github.io/AutonomousVehicleControlBeginnersGuide/index.html)
+
+![preview](https://shisatoyano.github.io/AutonomousVehicleControlBeginnersGuide/social_preview.png)
+
+Learn autonomous driving by building it: Python simulations and an open textbook of self-driving car algorithms (localization, mapping, path planning, path t...
+
+---
+### [GitHub - HoarderSam/ChiplessLRS: An ExpressLRS receiver with no radio chip · GitHub](https://github.com/HoarderSam/ChiplessLRS)
+
+![preview](https://opengraph.githubassets.com/90144536ea6692b3198570a7bdd8a472ab7d3ee666c790482f7984a3138c79ce/HoarderSam/ChiplessLRS)
+
+An ExpressLRS receiver with no radio chip. Contribute to HoarderSam/ChiplessLRS development by creating an account on GitHub.
+
+---

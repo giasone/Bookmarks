@@ -620,3 +620,6 @@ Convert PDF to EPUB free for text documents. Automatic chapter detection, a work
 GitHub is the foundation of collaborating as a team in the AI age. AI agents like Claude Code and Codex get their instructions and skills from Markdown files: text files you can write in everyday language. When you keep them on GitHub, your team can share them, improve them together and see exactly what changed. You'll set it up on your own laptop and edit a real skill, with step-by-step guidance.
 
 ---
+### [GhostESP web flasher for ESP32-C3 Super Mini](https://ghostesp-c3-supermini.pages.dev/)
+
+---
