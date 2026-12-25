@@ -613,3 +613,10 @@ A 23-part series breaking down the distributed-systems fundamentals behind every
 Convert PDF to EPUB free for text documents. Automatic chapter detection, a working table of contents, and reflowable text sized for Kindle and any e-reader.
 
 ---
+### [GitHub for Product Managers to Work with AI Agents](https://maven.com/p/820bea/git-hub-for-product-managers-to-work-with-ai-agents?utm_source=linkedin&utm_medium=k-github-loc)
+
+![preview](https://maven.com/api/og/free-lesson/820bea?v=2d8j1a4eb03)
+
+GitHub is the foundation of collaborating as a team in the AI age. AI agents like Claude Code and Codex get their instructions and skills from Markdown files: text files you can write in everyday language. When you keep them on GitHub, your team can share them, improve them together and see exactly what changed. You'll set it up on your own laptop and edit a real skill, with step-by-step guidance.
+
+---

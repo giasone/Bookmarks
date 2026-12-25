@@ -2703,4 +2703,24 @@ Design circuit boards with code! ✨ Get software-like design reuse 🚀, valida
 
 ![preview](https://opengraph.githubassets.com/7e4542305cf88a32d7adaa672a5cc0538dcd5b4466ae4fce1e3c6f6a8d12504b/POWER-PILL/ASCII-Aquarium)
 
-ASCII Aquarium turns your Cheap Yellow Display into an tiny animated ASCII fish tank. It renders a live aquarium scene with animated fish, bubbles, swaying seaweed, tap-to-feed food flakes, occasional octopus & seahorse visitors, selectable backgrounds, preferences, optional Wi-Fi clock sync, & More! - POWER-PILL/ASCII-Aquarium
+ASCII Aquarium turns your Cheap Yellow Display into an tiny animated ASCII fish tank. It renders a live aquarium scene with animated fish, bubbles, swaying seaweed, tap-to-feed food flakes, occasional octopus & seahorse visitors, selectable backgrounds, preferences, optional Wi-Fi clock sync, & More! - POWER-PILL/ASCII-Aquarium### [GitHub - scerstt/PlayRX: Low Latency FPV Analog & HDZero Receiver for Windows, Linux & Mac using USB Wifi Dongles! · GitHub](https://github.com/scerstt/PlayRX)
+
+![preview](https://opengraph.githubassets.com/4b93c0fa9a5a9221a4e11a05a761156b6ce04b74c12bb2245abd3c4527c3f27f/scerstt/PlayRX)
+
+Low Latency FPV Analog & HDZero Receiver for Windows, Linux & Mac using USB Wifi Dongles! - scerstt/PlayRX
+
+---
+### [GitHub - corki1337/wifi-fpv: Watch analog 5.8 GHz FPV video with your PC's built-in MediaTek Wi-Fi card · GitHub](https://github.com/corki1337/wifi-fpv)
+
+![preview](https://opengraph.githubassets.com/772570666daa4e5c59e39a4136e808ad56d56962ef5a34c5e3b47b0268209438/corki1337/wifi-fpv)
+
+Watch analog 5.8 GHz FPV video with your PC's built-in MediaTek Wi-Fi card - corki1337/wifi-fpv
+
+---
+### [GitHub - hridaya423/kelvin: PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents. · GitHub](https://github.com/hridaya423/kelvin)
+
+![preview](https://repository-images.githubusercontent.com/1482564197/6f0a9130-ac5c-45c6-8dd3-0f07da1041df)
+
+PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents. - hridaya423/kelvin
+
+---
