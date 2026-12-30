@@ -721,3 +721,10 @@ Stage 4: Understand the fundamentals
 #crewai #aiagents #openai #microsoft | 12 comments on LinkedIn
 
 ---
+### [This Wi-Fi Chip Has No 4G Modem. We Read a 4G Tower With It Anyway. | Dotstar](https://dotstarsystems.com/blog/esp32-c6-lte-tower-mib/)
+
+![preview](https://dotstarsystems.com/blog/esp32-c6-lte-tower-mib-hero.png)
+
+An ESP32-C6 has no LTE modem, but its Wi-Fi radio hears LTE band 40 well enough to decode it. We read the broadcast message of three live 4G cells, checked the result against a clock, and measured how loud 4G is next to Wi-Fi through the same radio.
+
+---

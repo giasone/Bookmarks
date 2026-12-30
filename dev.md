@@ -2922,3 +2922,24 @@ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runni
 An open-source modular computer built around the Intel 8088 CPU. - i-melnichenko/8088-homebrew-computer
 
 ---
+### [GitHub - andrei-staicu/picolinux: Linux 6.12 running natively on a stock Raspberry Pi Pico 2 W: 520 KB of RAM, no PSRAM, no SD card · GitHub](https://github.com/andrei-staicu/picolinux)
+
+![preview](https://opengraph.githubassets.com/f6e587daa3ef794d05fa18a17b2c951e3dbe32d9d626940ab4296fdc04ed1cf0/andrei-staicu/picolinux)
+
+Linux 6.12 running natively on a stock Raspberry Pi Pico 2 W: 520 KB of RAM, no PSRAM, no SD card - andrei-staicu/picolinux
+
+---
+### [GitHub - SAMS0N1TE/LakeShark: Handheld T Display P4 & ESP32-P4 SDR scanners - RTL-SDR or LR2021 SDR, P25 Phase 1, FM/AM, ADS-B and POCSAG, plus onboard LoRa/MeshCore, GPS and Flipper .sub capture. No PC. · GitHub](https://github.com/SAMS0N1TE/LakeShark)
+
+![preview](https://repository-images.githubusercontent.com/1273806724/d3dffaa7-eaeb-4ddb-992c-a42ed88d7f3d)
+
+Handheld T Display P4 & ESP32-P4 SDR scanners - RTL-SDR or LR2021 SDR, P25 Phase 1, FM/AM, ADS-B and POCSAG, plus onboard LoRa/MeshCore, GPS and Flipper .sub capture. No PC. - SAMS0N1TE/LakeShark
+
+---
+### [GitHub - pisppus/Pip3D: Fast and lightweight 3D graphics, physics and spatial audio engine for ESP32-S3. · GitHub](https://github.com/pisppus/Pip3D)
+
+![preview](https://repository-images.githubusercontent.com/1094492812/835a97ec-a207-4ede-a2ba-da33465b1a27)
+
+Fast and lightweight 3D graphics, physics and spatial audio engine for ESP32-S3. - pisppus/Pip3D
+
+---
