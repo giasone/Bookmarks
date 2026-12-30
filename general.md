@@ -625,3 +625,17 @@ GitHub is the foundation of collaborating as a team in the AI age. AI agents lik
 ---
 - https://www.reddit.com/r/fpv/s/JCjUPmkLcN
 ---
+### [Free Online PCB & Schematic File Converter | pcbx.tools](https://pcbx.tools/)
+
+![preview](https://pcbx.tools/assets/social-card.png)
+
+Open Altium, KiCad, Allegro, OrCAD, EAGLE, PADS and Gerber files in the browser. See every layer and sheet, then convert to the program you use. Free.
+
+---
+### [Agent Engineer | AddyOsmani.com](https://addyosmani.com/agents/)
+
+![preview](https://res.cloudinary.com/ddxwdqwkr/image/upload/w_1600,h_836,q_100/l_text:Karla_72_bold:Agent Engineer,co_rgb:ffe4e6,c_fit,w_1400,h_240/fl_layer_apply,g_south_west,x_100,y_180/l_text:Karla_48:addyosmani.com%2520%25C2%25B7%2520,co_rgb:ffe4e680,c_fit,w_1400/fl_layer_apply,g_south_west,x_100,y_100/l_twitter_name:addyosmani/c_thumb,g_face,r_max,w_380,h_380,q_100/fl_layer_apply,w_140,g_north_west,x_100,y_100/v1681336739/addy/grain-gradient.png)
+
+A free course for software engineers on AI agents. Learn fundamentals, design patterns, tools, memory, multi-agent systems, and how to build production agents.
+
+---

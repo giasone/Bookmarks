@@ -2845,3 +2845,24 @@ Retro style handheld game console built using RP2040 - GameTiger-console/firmwar
 Generate contact sheets from your photo library, right from the command line. - msetkowski/contact-sheet
 
 ---
+### [GitHub - igorklochko/pocket-chip-mainline · GitHub](https://github.com/igorklochko/pocket-chip-mainline)
+
+![preview](https://opengraph.githubassets.com/4be636da60fefa0dc65aed33080091536a7b787886a246208c676ff82b24790b/igorklochko/pocket-chip-mainline)
+
+Contribute to igorklochko/pocket-chip-mainline development by creating an account on GitHub.
+
+---
+### [GitHub - addyosmani/agent-engineer: Agent Engineer - a practical course for software engineers · GitHub](https://github.com/addyosmani/agent-engineer)
+
+![preview](https://opengraph.githubassets.com/8865af6ff192b5f76616ea266a54c6cae57a4c74da9a7671c3b2b4fcf9f30fbf/addyosmani/agent-engineer)
+
+Agent Engineer - a practical course for software engineers - addyosmani/agent-engineer
+
+---
+### [GitHub - bclml/hopcell: Design that adds WiFi HaLow and voice messages to a MeshCore LoRa network · GitHub](https://github.com/bclml/hopcell)
+
+![preview](https://opengraph.githubassets.com/f853a3fa7aceaeeba38fec105155b7048b498dc89aaa33785984dc8c6e61e1af/bclml/hopcell)
+
+Design that adds WiFi HaLow and voice messages to a MeshCore LoRa network - bclml/hopcell
+
+---
