@@ -2810,3 +2810,38 @@ Learn autonomous driving by building it: Python simulations and an open textbook
 An ExpressLRS receiver with no radio chip. Contribute to HoarderSam/ChiplessLRS development by creating an account on GitHub.
 
 ---
+### [GitHub - RaduTek/CEonPi: Windows Embedded Compact (CE) on Raspberry Pi · GitHub](https://github.com/RaduTek/CEonPi)
+
+![preview](https://opengraph.githubassets.com/2b2919d3f788c1ce96194e03f74458285f20e3f65792f8ed40a78a322d4efa31/RaduTek/CEonPi)
+
+Windows Embedded Compact (CE) on Raspberry Pi. Contribute to RaduTek/CEonPi development by creating an account on GitHub.
+
+---
+### [GitHub - Cachaza/esp32-s3-elrs-tx: Experimental ExpressLRS 2.4 GHz transmitter on the ESP32-S3 internal radio. 250 Hz LoRa, frequency hopping and telemetry. Isolated bench tests only. · GitHub](https://github.com/Cachaza/esp32-s3-elrs-tx)
+
+![preview](https://opengraph.githubassets.com/736df60bd45e0bc1c82b10ea4fdf028d16adbb7bf3f66926b8ad190413263141/Cachaza/esp32-s3-elrs-tx)
+
+Experimental ExpressLRS 2.4 GHz transmitter on the ESP32-S3 internal radio. 250 Hz LoRa, frequency hopping and telemetry. Isolated bench tests only. - Cachaza/esp32-s3-elrs-tx
+
+---
+### [phantomdrive/src/unlock_file.c at 8b4851f30147331e2cde360973ea9227f443e116 · o7-machinehum/phantomdrive · GitHub](https://github.com/o7-machinehum/phantomdrive/blob/8b4851f30147331e2cde360973ea9227f443e116/src/unlock_file.c)
+
+![preview](https://opengraph.githubassets.com/5b67b189b8761f93d5e76f7a6328f20c69bfecf7f2dd7782d87de08424e6da1b/o7-machinehum/phantomdrive)
+
+Seemingly normal USB drive with a hidden security feature - phantomdrive/src/unlock_file.c at 8b4851f30147331e2cde360973ea9227f443e116 · o7-machinehum/phantomdrive
+
+---
+### [GitHub - GameTiger-console/firmware: Retro style handheld game console built using RP2040 · GitHub](https://github.com/codetiger/GameTiger)
+
+![preview](https://opengraph.githubassets.com/04cf16286a6283afdbf0a24a5846921f628a4c3486da1320c499080303e1b769/GameTiger-console/firmware)
+
+Retro style handheld game console built using RP2040 - GameTiger-console/firmware
+
+---
+### [GitHub - msetkowski/contact-sheet: Generate contact sheets from your photo library, right from the command line. · GitHub](https://github.com/msetkowski/contact-sheet)
+
+![preview](https://opengraph.githubassets.com/b954953eda8e5bea0f2e5b4f45172fc8f00151bb9610cfab1abad3e9cdc4461f/msetkowski/contact-sheet)
+
+Generate contact sheets from your photo library, right from the command line. - msetkowski/contact-sheet
+
+---

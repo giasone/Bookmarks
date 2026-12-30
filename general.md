@@ -623,3 +623,5 @@ GitHub is the foundation of collaborating as a team in the AI age. AI agents lik
 ### [GhostESP web flasher for ESP32-C3 Super Mini](https://ghostesp-c3-supermini.pages.dev/)
 
 ---
+- https://www.reddit.com/r/fpv/s/JCjUPmkLcN
+---
