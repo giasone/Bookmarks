@@ -639,3 +639,10 @@ Open Altium, KiCad, Allegro, OrCAD, EAGLE, PADS and Gerber files in the browser.
 A free course for software engineers on AI agents. Learn fundamentals, design patterns, tools, memory, multi-agent systems, and how to build production agents.
 
 ---
+### [Stealthy - a hand-made ESP32-S3 e-ink badge](https://stealthy.elyesghazel.ch/)
+
+![preview](https://stealthy.elyesghazel.ch/assets/og.jpg)
+
+Stealthy is a pocket badge by Elyes Ghazel: own ESP32-S3 board, 2.13 inch e-ink screen, four buttons, infrared, 3D printed case.
+
+---

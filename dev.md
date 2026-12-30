@@ -2866,3 +2866,31 @@ Agent Engineer - a practical course for software engineers - addyosmani/agent-en
 Design that adds WiFi HaLow and voice messages to a MeshCore LoRa network - bclml/hopcell
 
 ---
+### [GitHub - kodeckproject/kodeck-linux: Native Linux on the Kodeck ESP32-S3 handheld — board support, framebuffer UI, Wi-Fi, sound, and experiments. Based on Waiti Linux. · GitHub](https://github.com/kodeckproject/kodeck-linux)
+
+![preview](https://opengraph.githubassets.com/2b02c6d573c42a5eea4927100e0f2bbb42b4bf32287f2f791e8ea06cfa8fe50a/kodeckproject/kodeck-linux)
+
+Native Linux on the Kodeck ESP32-S3 handheld — board support, framebuffer UI, Wi-Fi, sound, and experiments. Based on Waiti Linux. - kodeckproject/kodeck-linux
+
+---
+### [GitHub - AlirezaBeigiMech/barepiphany: BarePiphany: a Raspberry Pi 4B that chats and sees with no operating system. Qwen3.5-2B, NanoDet and Camera Module 3 on bare metal. · GitHub](https://github.com/AlirezaBeigiMech/barepiphany)
+
+![preview](https://opengraph.githubassets.com/794364bb27bc82e56d8efa289a16b073a2520b1a1136b08711deceedb535bbaf/AlirezaBeigiMech/barepiphany)
+
+BarePiphany: a Raspberry Pi 4B that chats and sees with no operating system. Qwen3.5-2B, NanoDet and Camera Module 3 on bare metal. - AlirezaBeigiMech/barepiphany
+
+---
+### [GitHub - cpq/cpq.github.io · GitHub](https://github.com/cpq/cpq.github.io/tree/master)
+
+![preview](https://opengraph.githubassets.com/3159fccf3751dbe3902f23daee88f295960f5bb71f1a38d5fa0a99cdba5e399f/cpq/cpq.github.io)
+
+Contribute to cpq/cpq.github.io development by creating an account on GitHub.
+
+---
+### [GitHub - nicolaszimmer/noGPS-location · GitHub](https://github.com/nicolaszimmer/noGPS-location)
+
+![preview](https://opengraph.githubassets.com/5be3828f54d13fec8c33c2e5955ebc0b6fb2e76ffde915fa7867d8ed26d01634/nicolaszimmer/noGPS-location)
+
+Contribute to nicolaszimmer/noGPS-location development by creating an account on GitHub.
+
+---
