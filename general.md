@@ -646,3 +646,78 @@ A free course for software engineers on AI agents. Learn fundamentals, design pa
 Stealthy is a pocket badge by Elyes Ghazel: own ESP32-S3 board, 2.13 inch e-ink screen, four buttons, infrared, 3D printed case.
 
 ---
+### [#anthropic #darioamodei #aijobs #jobs #machinelearning #techjobs #api #llm #crewai #aiagents #openai #microsoft | Chirag Goel | 12 comments](https://lnkd.in/p/e7xzFS2K)
+
+![preview](https://media.licdn.com/dms/image/v2/D5622AQETMOza9seALQ/feedshare-shrink_800/B56aK9mnUOI4Ag-/0/1798477346315?e=2147483647&v=beta&t=7uoD5pd6HI0MVZyIYLy7anlQwZzkmUQMVrpNbWLMJcE)
+
+Someone asked Anthropic CEO Dario Amodei: What should a young person who just graduated from high school do right now?
+
+He didn't recommend a particular major. Instead, he offered a reality check:
+
+“AI can already do the work of junior lawyers, junior financial analysts, and junior consultants.
+
+We can’t deny that it will eliminate some jobs, and there could be quite a few of them.”
+
+His advice? Learn how to use AI effectively.
+
+Not just asking ChatGPT questions. Learn to automate workflows, build AI agents, and develop applications that solve real-world problems.
+
+The best part? Many leading AI companies offer free learning materials and open-source projects.
+
+Here are 14 valuable resources, organized into four learning stages.
+
+Stage 1: Master prompting and APIs
+
+1. Anthropic Prompt Engineering Tutorial – Master prompt design through interactive exercises.
+   https://lnkd.in/gc9xzpPB
+
+2. Anthropic Courses – Learn API fundamentals, prompting, tool use, and evaluations.
+   https://lnkd.in/gMr3Niqi
+
+3. Anthropic Cookbook – Explore practical Claude examples and reusable code.
+   https://lnkd.in/gaTasSG9
+
+4. OpenAI Cookbook – Learn to integrate LLMs into real applications.
+   https://lnkd.in/gWvZhg57
+
+5. Prompt Engineering Guide – Explore prompting techniques and practical examples.
+   https://lnkd.in/gZrN7vx7
+
+Stage 2: Build AI applications
+
+6. Microsoft Generative AI for Beginners – A comprehensive 21-lesson course covering AI concepts and development.
+   https://lnkd.in/gdB4hAGm
+
+7. Google Generative AI Resources – Practical code examples and notebooks for building AI applications.
+   https://lnkd.in/gQ2Nbh78
+
+8. Claude Academy – Free official training on Claude, Claude Code, APIs, and AI workflows.
+   https://lnkd.in/gyBFgH-E
+
+Stage 3: Build AI agents
+
+9. Microsoft AI Agents for Beginners – Understand agent architecture and development patterns.
+   https://lnkd.in/gTePpaFn
+
+10. Hugging Face Agents Course – Learn to build and deploy AI agents hands-on.
+    https://lnkd.in/gQ3gzFuR
+
+11. CrewAI – Build multi-agent systems where AI agents collaborate on tasks.
+    https://lnkd.in/gJ2i5XxM
+
+12. Microsoft AutoGen – Explore multi-agent conversations and collaborative AI systems.
+    https://lnkd.in/g4max6as
+
+13. Awesome LLM Apps – Discover practical AI applications and projects to learn from.
+    https://lnkd.in/gnAuuJQP
+
+Stage 4: Understand the fundamentals
+
+14. Andrej Karpathy – Neural Networks: Zero to Hero – Understand neural networks, backpropagation, and how AI models learn from scratch.
+    https://lnkd.in/gDQPyKmC
+
+
+#Anthropic #darioamodei #aijobs #jobs #MachineLearning #techjobs #api #llm
+#crewai #aiagents #openai #microsoft | 12 comments on LinkedIn
+
+---

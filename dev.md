@@ -2894,3 +2894,31 @@ Contribute to cpq/cpq.github.io development by creating an account on GitHub.
 Contribute to nicolaszimmer/noGPS-location development by creating an account on GitHub.
 
 ---
+### [GitHub - Mohammask/VaultKey-S3: Open-source ESP32-S3 hardware password manager, 2FA authenticator, and USB FIDO2/CTAP2 Passkey security key with Android companion app. · GitHub](https://github.com/Mohammask/VaultKey-S3)
+
+![preview](https://opengraph.githubassets.com/d34edf4602a33d932c3bf5e62e331f57b6560fb45cedfe96827b42f5a2a958fb/Mohammask/VaultKey-S3)
+
+Open-source ESP32-S3 hardware password manager, 2FA authenticator, and USB FIDO2/CTAP2 Passkey security key with Android companion app. - Mohammask/VaultKey-S3
+
+---
+### [GitHub - d-ufrik/aether-flash: Fast, zero-config local coding models on Apple Silicon — powered by Splash + DFlash2 speculative decoding. · GitHub](https://github.com/d-ufrik/aether-flash)
+
+![preview](https://opengraph.githubassets.com/aab3f265b34fcd8382d4815514bb09a835e62a79d862e5fea2be772fd6448168/d-ufrik/aether-flash)
+
+Fast, zero-config local coding models on Apple Silicon — powered by Splash + DFlash2 speculative decoding. - d-ufrik/aether-flash
+
+---
+### [GitHub - alesha-pro/llm.asm: Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload). · GitHub](https://github.com/alesha-pro/llm.asm)
+
+![preview](https://opengraph.githubassets.com/d6ab1de177d11ef03b4c182688df42084ee062e8e7a641079e164bbad28d4f4e/alesha-pro/llm.asm)
+
+Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload). - alesha-pro/llm.asm
+
+---
+### [GitHub - i-melnichenko/8088-homebrew-computer: An open-source modular computer built around the Intel 8088 CPU. · GitHub](https://github.com/i-melnichenko/8088-homebrew-computer)
+
+![preview](https://opengraph.githubassets.com/6b0a33e2891abd9e76f799a0407da661b240ba11dd029d6c011560cd69f7160e/i-melnichenko/8088-homebrew-computer)
+
+An open-source modular computer built around the Intel 8088 CPU. - i-melnichenko/8088-homebrew-computer
+
+---
