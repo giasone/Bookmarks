@@ -70,7 +70,7 @@ A bridge that connects Meshtastic devices with Bitchat and vice versa for public
 ESP_hole is a low power, low feature, ad blocking DNS server for the ESP32 - twedds95/ESP_hole
 
 ---
-### [paperlesspaper · GitHub](https://github.com/paperlesspaper)
+### [GitHub - paperlesspaper](https://github.com/paperlesspaper)
 
 ![preview](https://avatars.githubusercontent.com/u/191095387?s=280&v=4)
 
@@ -84,7 +84,7 @@ Digital images. Analog aesthetics. paperlesspaper has 12 repositories available.
 A comprehensive Arduino library for ESP32 devices that provides seamless integration with the InkBase cloud API, enabling access to weather, stocks, crypto, news, calendar, travel, Spotify, and custom canvas data. - Cgriz365/InkBridge-ESP32
 
 ---
-### [GitHub - rbouteiller/airplay-esp32 · GitHub](https://github.com/rbouteiller/airplay-esp32)
+### [GitHub - rbouteiller/airplay-esp32](https://github.com/rbouteiller/airplay-esp32)
 
 ![preview](https://opengraph.githubassets.com/750c579da14397445a58d29d8793103c6f54580a7a4ffd459d66525092d0699e/rbouteiller/airplay-esp32)
 
@@ -175,7 +175,7 @@ Free, open source AI-powered desktop app that scans job listings, matches them a
 Local, Free CharacterAI with inference on Apple Silicon and ESP32 WebSocket transport - akdeb/Elato-Local
 
 ---
-### [GitHub - Keralots/BambuHelper · GitHub](https://github.com/Keralots/BambuHelper)
+### [GitHub - Keralots/BambuHelper](https://github.com/Keralots/BambuHelper)
 
 ![preview](https://opengraph.githubassets.com/dbdab444fa82a1259bd78e63d3582433c028f9c08305b07d9d7c31a809d9fb87/Keralots/BambuHelper)
 
@@ -514,7 +514,7 @@ A curated list of code and resources for computer-controlled drawing machines an
 A curated list of code and resources for computer-controlled drawing machines and other visual art robots. - beardicus/awesome-plotters
 
 ---
-### [GitHub - DeadTomGC/seeker · GitHub](https://github.com/DeadTomGC/seeker)
+### [GitHub - DeadTomGC/seeker](https://github.com/DeadTomGC/seeker)
 
 ![preview](https://opengraph.githubassets.com/944f8334d40eb203ee651147ea3623d982f6b7a7288f7de9e557fc63d10cb921/DeadTomGC/seeker)
 
@@ -885,7 +885,7 @@ Contribute to tanakamasayuki/PCMFlowG722 development by creating an account on G
 Free and open implementation of the CMSIS-DAP debugger firmware - ataradov/free-dap
 
 ---
-### [market-viewer · GitHub](https://github.com/market-viewer)
+### [GitHub - market-viewer](https://github.com/market-viewer)
 
 ![preview](https://avatars.githubusercontent.com/u/265116575?s=280&v=4)
 
@@ -1925,7 +1925,7 @@ Skill to bring your own OpenAI, Gemini, or local AI models to the Rabbit R1 via 
 Flipper Zero app for ESL research using IR. All based on https://www.furrtek.org/?a=esl - i12bp8/TagTinker
 
 ---
-### [OpenZiti · GitHub](https://github.com/openziti)
+### [GitHub - OpenZiti](https://github.com/openziti)
 
 ![preview](https://avatars.githubusercontent.com/u/65675559?s=280&v=4)
 
@@ -2567,7 +2567,7 @@ Port of Alpine Linux to the Next Thing Co. C.H.I.P.
 Largly based on work by [Ben Young/computermouth](https://github.com/computermouth), who's [x-chip-os](https://github.com/nextthingco/x-chip-os) provided headless Alpine images, and graphical/pocket Debian images. My work was basically just merging the PocketCHIP files from the Debian packages over to Alpine. - foxt/chip-alpine 
 
 ---
-### [GitHub - limengdu/xiao-esp32c5-labs · GitHub](https://github.com/limengdu/xiao-esp32c5-labs)
+### [GitHub - limengdu/xiao-esp32c5-labs](https://github.com/limengdu/xiao-esp32c5-labs)
 
 ![preview](https://opengraph.githubassets.com/8e039944d1cd0d8aa0076b533739abaafe7c79c9cc1b070cbe1c2f5ea73ffb98/limengdu/xiao-esp32c5-labs)
 
@@ -2637,7 +2637,7 @@ Mango turns a plain-language idea into a 3D robot design, checks that the parts 
 VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. - debpalash/VoiceStudio
 
 ---
-### [haretic · GitHub](https://github.com/haretic)
+### [GitHub - haretic](https://github.com/haretic)
 
 ![preview](https://avatars.githubusercontent.com/u/339852071?s=280&v=4)
 
@@ -2810,133 +2810,133 @@ Learn autonomous driving by building it: Python simulations and an open textbook
 An ExpressLRS receiver with no radio chip. Contribute to HoarderSam/ChiplessLRS development by creating an account on GitHub.
 
 ---
-### [GitHub - RaduTek/CEonPi: Windows Embedded Compact (CE) on Raspberry Pi · GitHub](https://github.com/RaduTek/CEonPi)
+### [GitHub - RaduTek/CEonPi: Windows Embedded Compact (CE) on Raspberry Pi](https://github.com/RaduTek/CEonPi)
 
 ![preview](https://opengraph.githubassets.com/2b2919d3f788c1ce96194e03f74458285f20e3f65792f8ed40a78a322d4efa31/RaduTek/CEonPi)
 
 Windows Embedded Compact (CE) on Raspberry Pi. Contribute to RaduTek/CEonPi development by creating an account on GitHub.
 
 ---
-### [GitHub - Cachaza/esp32-s3-elrs-tx: Experimental ExpressLRS 2.4 GHz transmitter on the ESP32-S3 internal radio. 250 Hz LoRa, frequency hopping and telemetry. Isolated bench tests only. · GitHub](https://github.com/Cachaza/esp32-s3-elrs-tx)
+### [GitHub - Cachaza/esp32-s3-elrs-tx](https://github.com/Cachaza/esp32-s3-elrs-tx)
 
 ![preview](https://opengraph.githubassets.com/736df60bd45e0bc1c82b10ea4fdf028d16adbb7bf3f66926b8ad190413263141/Cachaza/esp32-s3-elrs-tx)
 
 Experimental ExpressLRS 2.4 GHz transmitter on the ESP32-S3 internal radio. 250 Hz LoRa, frequency hopping and telemetry. Isolated bench tests only. - Cachaza/esp32-s3-elrs-tx
 
 ---
-### [phantomdrive/src/unlock_file.c at 8b4851f30147331e2cde360973ea9227f443e116 · o7-machinehum/phantomdrive · GitHub](https://github.com/o7-machinehum/phantomdrive/blob/8b4851f30147331e2cde360973ea9227f443e116/src/unlock_file.c)
+### [GitHub - phantomdrive/src/unlock_file.c at 8b4851f30147331e2cde360973ea9227f443e116 · o7-machinehum/phantomdrive](https://github.com/o7-machinehum/phantomdrive/blob/8b4851f30147331e2cde360973ea9227f443e116/src/unlock_file.c)
 
 ![preview](https://opengraph.githubassets.com/5b67b189b8761f93d5e76f7a6328f20c69bfecf7f2dd7782d87de08424e6da1b/o7-machinehum/phantomdrive)
 
 Seemingly normal USB drive with a hidden security feature - phantomdrive/src/unlock_file.c at 8b4851f30147331e2cde360973ea9227f443e116 · o7-machinehum/phantomdrive
 
 ---
-### [GitHub - GameTiger-console/firmware: Retro style handheld game console built using RP2040 · GitHub](https://github.com/codetiger/GameTiger)
+### [GitHub - GameTiger-console/firmware](https://github.com/codetiger/GameTiger)
 
 ![preview](https://opengraph.githubassets.com/04cf16286a6283afdbf0a24a5846921f628a4c3486da1320c499080303e1b769/GameTiger-console/firmware)
 
 Retro style handheld game console built using RP2040 - GameTiger-console/firmware
 
 ---
-### [GitHub - msetkowski/contact-sheet: Generate contact sheets from your photo library, right from the command line. · GitHub](https://github.com/msetkowski/contact-sheet)
+### [GitHub - msetkowski/contact-sheet](https://github.com/msetkowski/contact-sheet)
 
 ![preview](https://opengraph.githubassets.com/b954953eda8e5bea0f2e5b4f45172fc8f00151bb9610cfab1abad3e9cdc4461f/msetkowski/contact-sheet)
 
 Generate contact sheets from your photo library, right from the command line. - msetkowski/contact-sheet
 
 ---
-### [GitHub - igorklochko/pocket-chip-mainline · GitHub](https://github.com/igorklochko/pocket-chip-mainline)
+### [GitHub - igorklochko/pocket-chip-mainline](https://github.com/igorklochko/pocket-chip-mainline)
 
 ![preview](https://opengraph.githubassets.com/4be636da60fefa0dc65aed33080091536a7b787886a246208c676ff82b24790b/igorklochko/pocket-chip-mainline)
 
 Contribute to igorklochko/pocket-chip-mainline development by creating an account on GitHub.
 
 ---
-### [GitHub - addyosmani/agent-engineer: Agent Engineer - a practical course for software engineers · GitHub](https://github.com/addyosmani/agent-engineer)
+### [GitHub - addyosmani/agent-engineer](https://github.com/addyosmani/agent-engineer)
 
 ![preview](https://opengraph.githubassets.com/8865af6ff192b5f76616ea266a54c6cae57a4c74da9a7671c3b2b4fcf9f30fbf/addyosmani/agent-engineer)
 
 Agent Engineer - a practical course for software engineers - addyosmani/agent-engineer
 
 ---
-### [GitHub - bclml/hopcell: Design that adds WiFi HaLow and voice messages to a MeshCore LoRa network · GitHub](https://github.com/bclml/hopcell)
+### [GitHub - bclml/hopcell](https://github.com/bclml/hopcell)
 
 ![preview](https://opengraph.githubassets.com/f853a3fa7aceaeeba38fec105155b7048b498dc89aaa33785984dc8c6e61e1af/bclml/hopcell)
 
 Design that adds WiFi HaLow and voice messages to a MeshCore LoRa network - bclml/hopcell
 
 ---
-### [GitHub - kodeckproject/kodeck-linux: Native Linux on the Kodeck ESP32-S3 handheld — board support, framebuffer UI, Wi-Fi, sound, and experiments. Based on Waiti Linux. · GitHub](https://github.com/kodeckproject/kodeck-linux)
+### [GitHub - kodeckproject/kodeck-linux](https://github.com/kodeckproject/kodeck-linux)
 
 ![preview](https://opengraph.githubassets.com/2b02c6d573c42a5eea4927100e0f2bbb42b4bf32287f2f791e8ea06cfa8fe50a/kodeckproject/kodeck-linux)
 
 Native Linux on the Kodeck ESP32-S3 handheld — board support, framebuffer UI, Wi-Fi, sound, and experiments. Based on Waiti Linux. - kodeckproject/kodeck-linux
 
 ---
-### [GitHub - AlirezaBeigiMech/barepiphany: BarePiphany: a Raspberry Pi 4B that chats and sees with no operating system. Qwen3.5-2B, NanoDet and Camera Module 3 on bare metal. · GitHub](https://github.com/AlirezaBeigiMech/barepiphany)
+### [GitHub - AlirezaBeigiMech/barepiphany](https://github.com/AlirezaBeigiMech/barepiphany)
 
 ![preview](https://opengraph.githubassets.com/794364bb27bc82e56d8efa289a16b073a2520b1a1136b08711deceedb535bbaf/AlirezaBeigiMech/barepiphany)
 
 BarePiphany: a Raspberry Pi 4B that chats and sees with no operating system. Qwen3.5-2B, NanoDet and Camera Module 3 on bare metal. - AlirezaBeigiMech/barepiphany
 
 ---
-### [GitHub - cpq/cpq.github.io · GitHub](https://github.com/cpq/cpq.github.io/tree/master)
+### [GitHub - cpq/cpq.github.io](https://github.com/cpq/cpq.github.io/tree/master)
 
 ![preview](https://opengraph.githubassets.com/3159fccf3751dbe3902f23daee88f295960f5bb71f1a38d5fa0a99cdba5e399f/cpq/cpq.github.io)
 
 Contribute to cpq/cpq.github.io development by creating an account on GitHub.
 
 ---
-### [GitHub - nicolaszimmer/noGPS-location · GitHub](https://github.com/nicolaszimmer/noGPS-location)
+### [GitHub - nicolaszimmer/noGPS-location](https://github.com/nicolaszimmer/noGPS-location)
 
 ![preview](https://opengraph.githubassets.com/5be3828f54d13fec8c33c2e5955ebc0b6fb2e76ffde915fa7867d8ed26d01634/nicolaszimmer/noGPS-location)
 
 Contribute to nicolaszimmer/noGPS-location development by creating an account on GitHub.
 
 ---
-### [GitHub - Mohammask/VaultKey-S3: Open-source ESP32-S3 hardware password manager, 2FA authenticator, and USB FIDO2/CTAP2 Passkey security key with Android companion app. · GitHub](https://github.com/Mohammask/VaultKey-S3)
+### [GitHub - Mohammask/VaultKey-S3](https://github.com/Mohammask/VaultKey-S3)
 
 ![preview](https://opengraph.githubassets.com/d34edf4602a33d932c3bf5e62e331f57b6560fb45cedfe96827b42f5a2a958fb/Mohammask/VaultKey-S3)
 
 Open-source ESP32-S3 hardware password manager, 2FA authenticator, and USB FIDO2/CTAP2 Passkey security key with Android companion app. - Mohammask/VaultKey-S3
 
 ---
-### [GitHub - d-ufrik/aether-flash: Fast, zero-config local coding models on Apple Silicon — powered by Splash + DFlash2 speculative decoding. · GitHub](https://github.com/d-ufrik/aether-flash)
+### [GitHub - d-ufrik/aether-flash](https://github.com/d-ufrik/aether-flash)
 
 ![preview](https://opengraph.githubassets.com/aab3f265b34fcd8382d4815514bb09a835e62a79d862e5fea2be772fd6448168/d-ufrik/aether-flash)
 
 Fast, zero-config local coding models on Apple Silicon — powered by Splash + DFlash2 speculative decoding. - d-ufrik/aether-flash
 
 ---
-### [GitHub - alesha-pro/llm.asm: Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload). · GitHub](https://github.com/alesha-pro/llm.asm)
+### [GitHub - alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)
 
 ![preview](https://opengraph.githubassets.com/d6ab1de177d11ef03b4c182688df42084ee062e8e7a641079e164bbad28d4f4e/alesha-pro/llm.asm)
 
 Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload). - alesha-pro/llm.asm
 
 ---
-### [GitHub - i-melnichenko/8088-homebrew-computer: An open-source modular computer built around the Intel 8088 CPU. · GitHub](https://github.com/i-melnichenko/8088-homebrew-computer)
+### [GitHub - i-melnichenko/8088-homebrew-computer](https://github.com/i-melnichenko/8088-homebrew-computer)
 
 ![preview](https://opengraph.githubassets.com/6b0a33e2891abd9e76f799a0407da661b240ba11dd029d6c011560cd69f7160e/i-melnichenko/8088-homebrew-computer)
 
 An open-source modular computer built around the Intel 8088 CPU. - i-melnichenko/8088-homebrew-computer
 
 ---
-### [GitHub - andrei-staicu/picolinux: Linux 6.12 running natively on a stock Raspberry Pi Pico 2 W: 520 KB of RAM, no PSRAM, no SD card · GitHub](https://github.com/andrei-staicu/picolinux)
+### [GitHub - andrei-staicu/picolinux](https://github.com/andrei-staicu/picolinux)
 
 ![preview](https://opengraph.githubassets.com/f6e587daa3ef794d05fa18a17b2c951e3dbe32d9d626940ab4296fdc04ed1cf0/andrei-staicu/picolinux)
 
 Linux 6.12 running natively on a stock Raspberry Pi Pico 2 W: 520 KB of RAM, no PSRAM, no SD card - andrei-staicu/picolinux
 
 ---
-### [GitHub - SAMS0N1TE/LakeShark: Handheld T Display P4 & ESP32-P4 SDR scanners - RTL-SDR or LR2021 SDR, P25 Phase 1, FM/AM, ADS-B and POCSAG, plus onboard LoRa/MeshCore, GPS and Flipper .sub capture. No PC. · GitHub](https://github.com/SAMS0N1TE/LakeShark)
+### [GitHub - SAMS0N1TE/LakeShark](https://github.com/SAMS0N1TE/LakeShark)
 
 ![preview](https://repository-images.githubusercontent.com/1273806724/d3dffaa7-eaeb-4ddb-992c-a42ed88d7f3d)
 
 Handheld T Display P4 & ESP32-P4 SDR scanners - RTL-SDR or LR2021 SDR, P25 Phase 1, FM/AM, ADS-B and POCSAG, plus onboard LoRa/MeshCore, GPS and Flipper .sub capture. No PC. - SAMS0N1TE/LakeShark
 
 ---
-### [GitHub - pisppus/Pip3D: Fast and lightweight 3D graphics, physics and spatial audio engine for ESP32-S3. · GitHub](https://github.com/pisppus/Pip3D)
+### [GitHub - pisppus/Pip3D](https://github.com/pisppus/Pip3D)
 
 ![preview](https://repository-images.githubusercontent.com/1094492812/835a97ec-a207-4ede-a2ba-da33465b1a27)
 
